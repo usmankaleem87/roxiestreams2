@@ -201,16 +201,6 @@
           "Referer": "https://roxiestreams.info/",
           "Origin": "https://roxiestreams.info"
         }
-      },
-      {
-        "type": "hls",
-        "url": "https://tedesco.formaturamaxi.com.br/fs2.m3u8",
-        "keys": {},
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
-        }
       }
     ],
     "error": null
@@ -327,6 +317,16 @@
           "Referer": "https://roxiestreams.info/",
           "Origin": "https://roxiestreams.info"
         }
+      },
+      {
+        "type": "hls",
+        "url": "https://bein-esp-xumo.amagi.tv/playlist.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
       }
     ],
     "error": null
@@ -423,6 +423,26 @@
           "Referer": "https://roxiestreams.info/",
           "Origin": "https://roxiestreams.info"
         }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin2.formaturamaxi.com.br/nba4.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin.formaturamaxi.com.br/nba4.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
       }
     ],
     "error": null
@@ -455,26 +475,6 @@
           "Referer": "https://roxiestreams.info/",
           "Origin": "https://roxiestreams.info"
         }
-      },
-      {
-        "type": "hls",
-        "url": "https://tedesco.formaturamaxi.com.br/nba5.m3u8",
-        "keys": {},
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
-        }
-      },
-      {
-        "type": "hls",
-        "url": "https://admin.formaturamaxi.com.br/nba5.m3u8",
-        "keys": {},
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
-        }
       }
     ],
     "error": null
@@ -501,6 +501,26 @@
       {
         "type": "hls",
         "url": "https://admin.formaturamaxi.com.br/nba7.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin2.formaturamaxi.com.br/nba6.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin.formaturamaxi.com.br/nba6.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
@@ -581,6 +601,36 @@
           "Referer": "https://roxiestreams.info/",
           "Origin": "https://roxiestreams.info"
         }
+      },
+      {
+        "type": "hls",
+        "url": "https://tedesco.formaturamaxi.com.br/ncaa.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin2.formaturamaxi.com.br/ncaa.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin.formaturamaxi.com.br/ncaa.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
       }
     ],
     "error": null
@@ -607,26 +657,6 @@
       {
         "type": "hls",
         "url": "https://admin.formaturamaxi.com.br/nba8.m3u8",
-        "keys": {},
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
-        }
-      },
-      {
-        "type": "hls",
-        "url": "https://tedesco.formaturamaxi.com.br/nba5.m3u8",
-        "keys": {},
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
-        }
-      },
-      {
-        "type": "hls",
-        "url": "https://admin.formaturamaxi.com.br/nba5.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
@@ -848,7 +878,7 @@
       },
       {
         "type": "hls",
-        "url": "https://tedesco.formaturamaxi.com.br/nhl.m3u8",
+        "url": "https://tedesco.formaturamaxi.com.br/ncaa.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
@@ -858,7 +888,17 @@
       },
       {
         "type": "hls",
-        "url": "https://admin.formaturamaxi.com.br/nhl.m3u8",
+        "url": "https://admin2.formaturamaxi.com.br/ncaa.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin.formaturamaxi.com.br/ncaa.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
@@ -959,26 +999,6 @@
           "Referer": "https://roxiestreams.info/",
           "Origin": "https://roxiestreams.info"
         }
-      },
-      {
-        "type": "hls",
-        "url": "https://tedesco.formaturamaxi.com.br/nba12.m3u8",
-        "keys": {},
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
-        }
-      },
-      {
-        "type": "hls",
-        "url": "https://admin.formaturamaxi.com.br/nba12.m3u8",
-        "keys": {},
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
-        }
       }
     ],
     "error": null
@@ -1005,6 +1025,36 @@
       {
         "type": "hls",
         "url": "https://admin.formaturamaxi.com.br/nhl4.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://tedesco.formaturamaxi.com.br/ncaa.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin2.formaturamaxi.com.br/ncaa.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin.formaturamaxi.com.br/ncaa.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
