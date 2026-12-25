@@ -40,6 +40,7 @@ OUTPUT_STATS   = os.getenv("OUTPUT_STATS", "stats.json")
 LIVE_GRACE_MIN = 15
 LIVE_MAX_HOURS = 18
 MAX_WORKERS    = 10
+FORCE_PW       = os.getenv("FORCE_PW", "0") == "1"
 
 CATEGORIES = {
     "soccer": "Soccer",
@@ -402,8 +403,8 @@ def scrape_categories_playwright(categories_to_fetch: dict[str, str]) -> dict[st
             for base in candidate_bases():
                 url = f"{base}/{clean_slug}"
                 try:
-                    resp = page.goto(url, wait_until="domcontentloaded", timeout=25000)
-                    page.wait_for_timeout(1200)
+                    resp = page.goto(url, wait_until="domcontentloaded", timeout=20000)
+                    page.wait_for_timeout(1000)
                     status = resp.status if resp else 0
                     if status != 200:
                         continue
@@ -616,6 +617,10 @@ def resolve_missing_dash_with_playwright(
 
     print(f"[INFO] Running Playwright fallback on {len(event_items)} events...")
     session = requests.Session()
+    block_re = re.compile(
+        r"(googletagmanager|google-analytics|doubleclick|chatango|favicon|\.(?:png|jpe?g|webp|gif|woff2?|css))",
+        re.IGNORECASE,
+    )
 
     with sync_playwright() as p:
         browser = p.chromium.launch(
@@ -629,8 +634,9 @@ def resolve_missing_dash_with_playwright(
         )
         context.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined});")
         page = context.new_page()
+        page.route("**/*", lambda route: route.abort() if block_re.search(route.request.url) else route.continue_())
 
-        for ev_url, ev_state in event_items:
+        for idx, (ev_url, ev_state) in enumerate(event_items):
             captured_pages = []
             seen_raw_urls = set()
 
@@ -650,45 +656,63 @@ def resolve_missing_dash_with_playwright(
                         except Exception:
                             pass
 
+            parsed = urlparse(ev_url)
+            rel_path = parsed.path + (f"?{parsed.query}" if parsed.query else "")
+            try_urls = [ev_url] + [
+                f"{b}{rel_path}" for b in candidate_bases() if not ev_url.startswith(b + "/")
+            ]
+
+            loaded = False
             page.on("response", on_response)
             try:
-                page.goto(ev_url, wait_until="domcontentloaded", timeout=25000)
-                page.wait_for_timeout(1200)
-                captured_pages.append({"url": ev_url, "final_url": page.url, "body": page.content()})
+                for attempt_url in try_urls[:2]:
+                    for wait_mode in ("domcontentloaded", "commit"):
+                        try:
+                            page.goto(attempt_url, wait_until=wait_mode, timeout=15000)
+                            page.wait_for_timeout(1000)
+                            captured_pages.append({"url": attempt_url, "final_url": page.url, "body": page.content()})
+                            loaded = True
+                            break
+                        except Exception:
+                            time.sleep(0.8)
+                    if loaded:
+                        break
 
-                btns = page.locator("[onclick*='playIframePlayer']")
-                count = min(btns.count(), 8)
-                for i in range(count):
-                    try:
-                        btns.nth(i).click(timeout=2000)
-                        page.wait_for_timeout(1200)
-                    except Exception:
-                        continue
+                if loaded:
+                    btns = page.locator("[onclick*='playIframePlayer']")
+                    count = min(btns.count(), 6)
+                    for i in range(count):
+                        try:
+                            btns.nth(i).click(timeout=1500)
+                            page.wait_for_timeout(900)
+                        except Exception:
+                            continue
 
-                for frame in page.frames:
-                    try:
-                        f_url = frame.url
-                        if f_url and f_url != "about:blank":
-                            captured_pages.append({"url": f_url, "final_url": f_url, "body": frame.content()})
-                    except Exception:
-                        continue
-            except Exception as exc:
-                print(f"[WARN] Playwright failed on {ev_url}: {exc}")
+                    for frame in page.frames:
+                        try:
+                            f_url = frame.url
+                            if f_url and f_url != "about:blank":
+                                captured_pages.append({"url": f_url, "final_url": f_url, "body": frame.content()})
+                        except Exception:
+                            continue
+                else:
+                    print(f"[WARN] Playwright failed on {ev_url} (all retries/mirrors)")
             finally:
                 page.remove_listener("response", on_response)
 
             pw_sources = parse_pages_for_sources(captured_pages, session, roxie_domains_box, ev_state)
             existing = resolve_cache.get(ev_url, {"sources": [], "error": None, "sub_codes": {}})
             seen = {s["url"] for s in existing["sources"]}
-
             for s in pw_sources:
                 if s["url"] not in seen:
                     seen.add(s["url"])
                     existing["sources"].append(s)
-
             if existing["sources"]:
                 existing["error"] = None
             resolve_cache[ev_url] = existing
+
+            if idx + 1 < len(event_items):
+                time.sleep(random.uniform(0.3, 0.8))
 
         browser.close()
 
@@ -782,7 +806,7 @@ def build_playlist():
     needs_pw = [
         (url, unique_urls[url])
         for url, res in resolve_cache.items()
-        if not any(s["type"] == "dash" and s.get("keys") for s in res.get("sources", []))
+        if FORCE_PW or not res.get("sources")
     ]
     if needs_pw and HAS_PLAYWRIGHT:
         resolve_missing_dash_with_playwright(needs_pw, resolve_cache, roxie_domains_box)
