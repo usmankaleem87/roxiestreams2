@@ -40,7 +40,9 @@ OUTPUT_STATS   = os.getenv("OUTPUT_STATS", "stats.json")
 LIVE_GRACE_MIN = 15
 LIVE_MAX_HOURS = 18
 MAX_WORKERS    = 10
+VERIFY_WORKERS = 16
 FORCE_PW       = os.getenv("FORCE_PW", "0") == "1"
+KEEP_BLOCKED   = os.getenv("KEEP_BLOCKED", "1") == "1"  # 1 = keep 403/401/429 (geo/IP gated), 0 = strict 200/206 only
 
 CATEGORIES = {
     "soccer": "Soccer",
@@ -155,42 +157,103 @@ def fetch(session: requests.Session, url: str, referer: str | None = None, is_if
         return {"body": "", "code": 0, "final_url": url, "err": str(exc)}
 
 
-def check_live_stream_status(url: str, stream_type: str) -> str:
+def probe_stream(src: dict) -> tuple[bool, str]:
     """
-    Used ONLY for LIVE events:
-      - 'alive'    : HTTP 200/206 with valid manifest
-      - 'not_found': HTTP 404/410 or empty/invalid manifest -> EXCLUDE
-      - 'blocked'  : HTTP 403/401/429 or timeout -> KEEP
+    Verify whether a stream URL is actually working.
+    Returns (is_working, reason).
     """
+    url = src["url"]
+    stype = src["type"]
+    headers = src.get("headers") or build_stream_headers(url)
+
+    if stype == "dash" and not src.get("keys"):
+        return False, "no_clearkey"
+
     try:
         resp = requests.get(
             url,
-            headers=build_stream_headers(url),
-            timeout=8,
+            headers=headers,
+            timeout=9,
             allow_redirects=True,
             stream=True,
         )
         code = resp.status_code
-        if code in (404, 410):
+
+        if code in (404, 410, 400, 405, 500, 502, 503, 504):
             resp.close()
-            return "not_found"
+            return False, f"http_{code}"
+
+        if code in (401, 403, 429):
+            resp.close()
+            if KEEP_BLOCKED:
+                return True, f"blocked_{code}"
+            return False, f"blocked_{code}"
+
         if code not in (200, 206):
             resp.close()
-            return "blocked"
+            return False, f"http_{code}"
 
-        chunk = next(resp.iter_content(chunk_size=4096), b"")
+        chunk = next(resp.iter_content(chunk_size=8192), b"")
         resp.close()
         text = chunk.decode("utf-8", errors="ignore").lstrip()
         if not text:
-            return "not_found"
+            return False, "empty_body"
 
-        if stream_type == "hls":
-            return "alive" if text.startswith("#EXTM3U") else "not_found"
-        if stream_type == "dash":
-            return "alive" if ("<MPD" in text or "urn:mpeg:dash:schema:mpd" in text or "<?xml" in text) else "not_found"
-        return "alive"
+        low = text.lower()
+        if "<html" in low or "<!doctype html" in low or "404 not found" in low:
+            return False, "html_error"
+
+        if stype == "hls":
+            if not text.startswith("#EXTM3U"):
+                return False, "invalid_m3u8"
+            # Check that a master playlist has at least one variant/segment reference
+            if "#EXT-X-STREAM-INF" in text or "#EXTINF" in text:
+                return True, "alive_hls"
+            return False, "empty_m3u8"
+
+        if stype == "dash":
+            if "<MPD" not in text and "urn:mpeg:dash:schema:mpd" not in text:
+                return False, "invalid_mpd"
+            return True, "alive_mpd"
+
+        return True, "alive"
+    except requests.Timeout:
+        return (True, "timeout_kept") if KEEP_BLOCKED else (False, "timeout")
     except Exception:
-        return "blocked"
+        return (True, "err_kept") if KEEP_BLOCKED else (False, "err")
+
+
+def verify_sources(sources: list[dict]) -> list[dict]:
+    if not sources:
+        return []
+
+    # Deduplicate by URL + sorted keys
+    unique = []
+    seen = set()
+    for s in sources:
+        key_sig = tuple(sorted((s.get("keys") or {}).items()))
+        sig = (s["type"], s["url"], key_sig)
+        if sig in seen:
+            continue
+        seen.add(sig)
+        unique.append(s)
+
+    working = []
+    with ThreadPoolExecutor(max_workers=min(VERIFY_WORKERS, len(unique))) as pool:
+        futs = {pool.submit(probe_stream, s): s for s in unique}
+        for fut in as_completed(futs):
+            src = futs[fut]
+            try:
+                ok, reason = fut.result()
+            except Exception:
+                ok, reason = (KEEP_BLOCKED, "probe_err")
+            if ok:
+                src["status"] = reason
+                working.append(src)
+
+    # Prefer verified alive streams ahead of blocked/timeout-kept ones
+    working.sort(key=lambda s: (0 if str(s.get("status", "")).startswith("alive") else 1))
+    return working
 
 
 def url_abs(base: str, rel: str) -> str:
@@ -415,8 +478,7 @@ def scrape_categories_playwright(categories_to_fetch: dict[str, str]) -> dict[st
                     if events:
                         results[slug] = events
                         break
-                except Exception as exc:
-                    print(f"[WARN] Playwright category failed on {url}: {exc}")
+                except Exception:
                     continue
 
         browser.close()
@@ -457,7 +519,7 @@ def parse_pages_for_sources(
         page_keys = extract_clearkeys(searchable)
         headers = build_stream_headers(final_url)
 
-        # 1) DASH (.mpd) + ClearKey
+        # 1) DASH (.mpd) + ClearKey only
         mpds = {}
         for u in re.findall(r'https?://[^\s"\'<>]+\.mpd(?:\?[^\s"\'<>]*)?', searchable, re.IGNORECASE):
             mpds[u] = True
@@ -469,11 +531,9 @@ def parse_pages_for_sources(
             mpds[url_abs(final_url, u)] = True
 
         for mpd in mpds.keys():
-            if not mpd or mpd in seen_urls:
+            if not mpd or mpd in seen_urls or not page_keys:
                 continue
             seen_urls.add(mpd)
-            if not page_keys:
-                continue
             candidates.append(
                 {
                     "type": "dash",
@@ -523,59 +583,26 @@ def parse_pages_for_sources(
                 domains_try = list(roxie_domains)
                 random.shuffle(domains_try)
 
-                if ev_state == "live":
-                    dest = None
-                    blocked_candidate = None
-                    for domain in domains_try[:8]:
-                        candidate = f"https://{sub}.{domain}/{stream_path.lstrip('/')}"
-                        if candidate in seen_urls:
-                            dest = candidate
-                            break
-                        status = check_live_stream_status(candidate, "hls")
-                        if status == "alive":
-                            dest = candidate
-                            break
-                        if status == "blocked" and blocked_candidate is None:
-                            blocked_candidate = candidate
-                    if not dest:
-                        dest = blocked_candidate
-                    if dest and dest not in seen_urls:
-                        seen_urls.add(dest)
-                        candidates.append(
-                            {
-                                "type": "hls",
-                                "url": dest,
-                                "keys": {},
-                                "headers": headers,
-                                "prevalidated": True,
-                            }
-                        )
-                else:
-                    candidate = f"https://{sub}.{domains_try[0]}/{stream_path.lstrip('/')}"
-                    if candidate not in seen_urls:
-                        seen_urls.add(candidate)
-                        candidates.append(
-                            {
-                                "type": "hls",
-                                "url": candidate,
-                                "keys": {},
-                                "headers": headers,
-                            }
-                        )
+                for domain in domains_try[:8]:
+                    candidate = f"https://{sub}.{domain}/{stream_path.lstrip('/')}"
+                    if candidate in seen_urls:
+                        continue
+                    seen_urls.add(candidate)
+                    candidates.append(
+                        {
+                            "type": "hls",
+                            "url": candidate,
+                            "keys": {},
+                            "headers": headers,
+                        }
+                    )
 
-    if ev_state != "live":
-        for s in candidates:
-            s.pop("prevalidated", None)
-        return candidates
+    if ev_state == "live":
+        return verify_sources(candidates)
 
-    valid_sources = []
-    for s in candidates:
-        if s.pop("prevalidated", False):
-            valid_sources.append(s)
-            continue
-        if check_live_stream_status(s["url"], s["type"]) != "not_found":
-            valid_sources.append(s)
-    return valid_sources
+    # For upcoming events, still drop keyless DASH and verify reachable manifests if possible
+    filtered = [s for s in candidates if not (s["type"] == "dash" and not s.get("keys"))]
+    return verify_sources(filtered)
 
 
 def resolve_event(session: requests.Session, event_url: str, roxie_domains_box: dict, ev_state: str) -> dict:
@@ -603,7 +630,7 @@ def resolve_event(session: requests.Session, event_url: str, roxie_domains_box: 
                 queue.append((sub_url, True))
 
     sources = parse_pages_for_sources(pages_html, session, roxie_domains_box, ev_state)
-    err = "no_source" if not sources else None
+    err = "no_working_source" if not sources else None
     return {"sources": sources, "error": err, "sub_codes": debug_sub_codes}
 
 
@@ -615,7 +642,6 @@ def resolve_missing_dash_with_playwright(
     if not HAS_PLAYWRIGHT or not event_items:
         return
 
-    print(f"[INFO] Running Playwright fallback on {len(event_items)} events...")
     session = requests.Session()
     block_re = re.compile(
         r"(googletagmanager|google-analytics|doubleclick|chatango|favicon|\.(?:png|jpe?g|webp|gif|woff2?|css))",
@@ -695,20 +721,14 @@ def resolve_missing_dash_with_playwright(
                                 captured_pages.append({"url": f_url, "final_url": f_url, "body": frame.content()})
                         except Exception:
                             continue
-                else:
-                    print(f"[WARN] Playwright failed on {ev_url} (all retries/mirrors)")
             finally:
                 page.remove_listener("response", on_response)
 
             pw_sources = parse_pages_for_sources(captured_pages, session, roxie_domains_box, ev_state)
             existing = resolve_cache.get(ev_url, {"sources": [], "error": None, "sub_codes": {}})
-            seen = {s["url"] for s in existing["sources"]}
-            for s in pw_sources:
-                if s["url"] not in seen:
-                    seen.add(s["url"])
-                    existing["sources"].append(s)
-            if existing["sources"]:
-                existing["error"] = None
+            combined = verify_sources([*existing["sources"], *pw_sources])
+            existing["sources"] = combined
+            existing["error"] = None if combined else "no_working_source"
             resolve_cache[ev_url] = existing
 
             if idx + 1 < len(event_items):
@@ -759,7 +779,16 @@ def build_playlist():
     session = requests.Session()
     roxie_domains_box = {"domains": None}
     raw_events = []
-    stats = {"events": 0, "with_sources": 0, "no_source": 0, "mpd_count": 0, "hls_count": 0, "failures": []}
+    stats = {
+        "events": 0,
+        "with_sources": 0,
+        "no_source": 0,
+        "mpd_count": 0,
+        "hls_count": 0,
+        "alive_count": 0,
+        "blocked_kept_count": 0,
+        "failures": [],
+    }
 
     missing_cats = {}
     for slug, label in CATEGORIES.items():
@@ -775,7 +804,6 @@ def build_playlist():
             missing_cats[slug] = label
 
     if missing_cats and HAS_PLAYWRIGHT:
-        print(f"[INFO] Requests returned 0 for {list(missing_cats.keys())}; trying Playwright...")
         pw_cats = scrape_categories_playwright(missing_cats)
         for slug, label in missing_cats.items():
             events = pw_cats.get(slug, [])
@@ -813,28 +841,32 @@ def build_playlist():
 
     all_events = []
     for e in raw_events:
-        res = resolve_cache.get(e["url"], {"sources": [], "error": "no_source"})
-        e["sources"] = res["sources"]
-        e["error"] = res["error"]
+        res = resolve_cache.get(e["url"], {"sources": [], "error": "no_working_source"})
+        working_srcs = verify_sources(res.get("sources", []))
+        e["sources"] = working_srcs
+        e["error"] = None if working_srcs else (res.get("error") or "no_working_source")
 
-        if not res["sources"]:
+        if not working_srcs:
             stats["no_source"] += 1
-            stats["failures"].append(
-                f"{e['cat']}: {e['title']} — {res['error'] or '?'} (sub_codes={res.get('sub_codes', {})})"
-            )
+            stats["failures"].append(f"{e['cat']}: {e['title']} — {e['error']}")
             continue
 
         stats["with_sources"] += 1
-        for s in res["sources"]:
+        for s in working_srcs:
             if s["type"] == "dash":
                 stats["mpd_count"] += 1
             else:
                 stats["hls_count"] += 1
+            st_tag = str(s.get("status", ""))
+            if st_tag.startswith("alive"):
+                stats["alive_count"] += 1
+            else:
+                stats["blocked_kept_count"] += 1
         all_events.append(e)
 
     if not all_events and os.path.exists(OUTPUT_M3U) and os.path.getsize(OUTPUT_M3U) > 32:
         atomic_write(OUTPUT_STATS, json.dumps(stats, indent=2, ensure_ascii=False))
-        print(f"[WARN] 0 resolved events; keeping existing {OUTPUT_M3U}")
+        print(f"[WARN] 0 working streams; keeping existing {OUTPUT_M3U}")
         return
 
     all_events.sort(key=lambda ev: (0 if ev["state"] == "live" else 1, ev["start"]))
@@ -862,9 +894,10 @@ def build_playlist():
 
     atomic_write(OUTPUT_M3U, "\n".join(m3u_lines) + "\n")
     print(
-        f"OK: {stats['events']} events, {stats['with_sources']} with sources "
-        f"(MPD with ClearKey: {stats['mpd_count']}, HLS: {stats['hls_count']}), "
-        f"{stats['no_source']} skipped/404 -> {OUTPUT_M3U}"
+        f"OK: {stats['events']} events, {stats['with_sources']} with working streams "
+        f"(alive: {stats['alive_count']}, blocked-kept: {stats['blocked_kept_count']}, "
+        f"MPD: {stats['mpd_count']}, HLS: {stats['hls_count']}), "
+        f"{stats['no_source']} dropped -> {OUTPUT_M3U}"
     )
 
 
