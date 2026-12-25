@@ -208,19 +208,25 @@ def probe_stream(src: dict) -> tuple[bool, str]:
         return False, f"err:{type(exc).__name__}"
 
 
-def verify_sources(sources: list[dict]) -> list[dict]:
-    if not sources:
-        return []
-
+def dedup_sources(sources: list[dict]) -> list[dict]:
     unique = []
     seen = set()
     for s in sources:
+        if s.get("type") == "dash" and not s.get("keys"):
+            continue
         key_sig = tuple(sorted((s.get("keys") or {}).items()))
         sig = (s["type"], s["url"], key_sig)
         if sig in seen:
             continue
         seen.add(sig)
         unique.append(s)
+    return unique
+
+
+def verify_live_sources(sources: list[dict]) -> list[dict]:
+    unique = dedup_sources(sources)
+    if not unique:
+        return []
 
     working = []
     with ThreadPoolExecutor(max_workers=min(VERIFY_WORKERS, len(unique))) as pool:
@@ -490,6 +496,7 @@ def parse_pages_for_sources(
     pages_html: list[dict],
     session: requests.Session,
     roxie_domains_box: dict,
+    ev_state: str,
 ) -> list[dict]:
     candidates = []
     seen_urls = set()
@@ -578,10 +585,14 @@ def parse_pages_for_sources(
                         }
                     )
 
-    return verify_sources(candidates)
+    if ev_state == "live":
+        return verify_live_sources(candidates)
+
+    # Upcoming: keep all candidates (after removing keyless DASH and duplicates)
+    return dedup_sources(candidates)
 
 
-def resolve_event(session: requests.Session, event_url: str, roxie_domains_box: dict) -> dict:
+def resolve_event(session: requests.Session, event_url: str, roxie_domains_box: dict, ev_state: str) -> dict:
     seen_pages = set()
     queue = [(event_url, False)]
     pages_html = []
@@ -605,8 +616,8 @@ def resolve_event(session: requests.Session, event_url: str, roxie_domains_box: 
             if sub_url not in seen_pages:
                 queue.append((sub_url, True))
 
-    sources = parse_pages_for_sources(pages_html, session, roxie_domains_box)
-    err = "no_working_source" if not sources else None
+    sources = parse_pages_for_sources(pages_html, session, roxie_domains_box, ev_state)
+    err = "no_working_source" if (ev_state == "live" and not sources) else ("no_source" if not sources else None)
     return {"sources": sources, "error": err, "sub_codes": debug_sub_codes}
 
 
@@ -638,7 +649,7 @@ def resolve_missing_dash_with_playwright(
         page = context.new_page()
         page.route("**/*", lambda route: route.abort() if block_re.search(route.request.url) else route.continue_())
 
-        for idx, (ev_url, _ev_state) in enumerate(event_items):
+        for idx, (ev_url, ev_state) in enumerate(event_items):
             captured_pages = []
             seen_raw_urls = set()
 
@@ -700,11 +711,13 @@ def resolve_missing_dash_with_playwright(
             finally:
                 page.remove_listener("response", on_response)
 
-            pw_sources = parse_pages_for_sources(captured_pages, session, roxie_domains_box)
+            pw_sources = parse_pages_for_sources(captured_pages, session, roxie_domains_box, ev_state)
             existing = resolve_cache.get(ev_url, {"sources": [], "error": None, "sub_codes": {}})
-            combined = verify_sources([*existing["sources"], *pw_sources])
-            existing["sources"] = combined
-            existing["error"] = None if combined else "no_working_source"
+            merged = dedup_sources([*existing["sources"], *pw_sources])
+            if ev_state == "live":
+                merged = verify_live_sources(merged)
+            existing["sources"] = merged
+            existing["error"] = None if merged else ("no_working_source" if ev_state == "live" else "no_source")
             resolve_cache[ev_url] = existing
 
             if idx + 1 < len(event_items):
@@ -757,8 +770,10 @@ def build_playlist():
     raw_events = []
     stats = {
         "events": 0,
-        "with_sources": 0,
-        "no_source": 0,
+        "live_total": 0,
+        "live_working": 0,
+        "live_dropped": 0,
+        "upcoming_kept": 0,
         "mpd_count": 0,
         "hls_count": 0,
         "failures": [],
@@ -795,8 +810,8 @@ def build_playlist():
     resolve_cache = {}
     with ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
         futures = {
-            pool.submit(resolve_event, requests.Session(), url, roxie_domains_box): url
-            for url, _st in unique_urls.items()
+            pool.submit(resolve_event, requests.Session(), url, roxie_domains_box, st): url
+            for url, st in unique_urls.items()
         }
         for fut in as_completed(futures):
             url = futures[fut]
@@ -815,18 +830,23 @@ def build_playlist():
 
     all_events = []
     for e in raw_events:
-        res = resolve_cache.get(e["url"], {"sources": [], "error": "no_working_source"})
-        working_srcs = verify_sources(res.get("sources", []))
-        e["sources"] = working_srcs
-        e["error"] = None if working_srcs else (res.get("error") or "no_working_source")
+        res = resolve_cache.get(e["url"], {"sources": [], "error": "no_source"})
+        srcs = dedup_sources(res.get("sources", []))
 
-        if not working_srcs:
-            stats["no_source"] += 1
-            stats["failures"].append(f"{e['cat']}: {e['title']} — {e['error']}")
-            continue
+        if e["state"] == "live":
+            stats["live_total"] += 1
+            srcs = verify_live_sources(srcs)
+            if not srcs:
+                stats["live_dropped"] += 1
+                stats["failures"].append(f"{e['cat']}: {e['title']} — no_working_live_source")
+                continue
+            stats["live_working"] += 1
+        else:
+            stats["upcoming_kept"] += 1
 
-        stats["with_sources"] += 1
-        for s in working_srcs:
+        e["sources"] = srcs
+        e["error"] = None if srcs else "no_source_yet"
+        for s in srcs:
             if s["type"] == "dash":
                 stats["mpd_count"] += 1
             else:
@@ -835,7 +855,7 @@ def build_playlist():
 
     if not all_events and os.path.exists(OUTPUT_M3U) and os.path.getsize(OUTPUT_M3U) > 32:
         atomic_write(OUTPUT_STATS, json.dumps(stats, indent=2, ensure_ascii=False))
-        print(f"[WARN] 0 200/206 working streams; keeping existing {OUTPUT_M3U}")
+        print(f"[WARN] 0 events in output; keeping existing {OUTPUT_M3U}")
         return
 
     all_events.sort(key=lambda ev: (0 if ev["state"] == "live" else 1, ev["start"]))
@@ -854,6 +874,17 @@ def build_playlist():
         logo = e.get("logo") or ""
 
         srcs = e["sources"]
+        if not srcs:
+            # Keep upcoming event entry even if stream URL isn't published yet
+            safe_title = m3u_attr(f"[UPCOMING] {time_str} - {base}")
+            m3u_lines.append(
+                f'#EXTINF:-1 tvg-id="" tvg-name="{safe_title}" '
+                f'group-title="{m3u_attr(group)}" tvg-logo="{m3u_attr(logo)}" live="false",{safe_title}'
+            )
+            m3u_lines.append(e["url"])
+            m3u_lines.append("")
+            continue
+
         multi = len(srcs) > 1
         for s_idx, src in enumerate(srcs):
             num = f" {s_idx + 1}" if multi else ""
@@ -863,9 +894,9 @@ def build_playlist():
 
     atomic_write(OUTPUT_M3U, "\n".join(m3u_lines) + "\n")
     print(
-        f"OK: {stats['events']} events, {stats['with_sources']} with 200/206 streams "
-        f"(MPD: {stats['mpd_count']}, HLS: {stats['hls_count']}), "
-        f"{stats['no_source']} dropped -> {OUTPUT_M3U}"
+        f"OK: Live working {stats['live_working']}/{stats['live_total']} "
+        f"(dropped {stats['live_dropped']}), Upcoming kept {stats['upcoming_kept']}, "
+        f"MPD: {stats['mpd_count']}, HLS: {stats['hls_count']} -> {OUTPUT_M3U}"
     )
 
 
