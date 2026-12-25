@@ -4,6 +4,7 @@ import json
 import os
 import random
 import re
+import threading
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
@@ -20,8 +21,16 @@ except ImportError:
     HAS_PLAYWRIGHT = False
 
 # ==================== CONFIGURATION ====================
-UA             = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-ROXIE_BASE     = "https://roxiestreams.info"
+UA             = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+ROXIE_BASE     = os.getenv("ROXIE_BASE", "https://roxiestreams.info").rstrip("/")
+ROXIE_MIRRORS  = [
+    u.strip().rstrip("/")
+    for u in os.getenv(
+        "ROXIE_MIRRORS",
+        "https://roxiestreams.info,https://roxiestreams.su,https://roxiestreams.biz,https://roxiestreams.cc",
+    ).split(",")
+    if u.strip()
+]
 ROXIE_TZ       = "America/Los_Angeles"
 DISPLAY_TZ     = os.getenv("DISPLAY_TZ", "Asia/Karachi")
 TIME_FORMAT    = "%Y-%m-%d %I:%M %p"
@@ -53,11 +62,45 @@ CATEGORY_LOGOS = {
     "default": f"{ROXIE_BASE}/imgs/iconn.png",
 }
 
-DEFAULT_HEADERS = {
-    "User-Agent": UA,
-    "Referer": f"{ROXIE_BASE}/",
-    "Origin": ROXIE_BASE,
-}
+DOMAIN_LOCK = threading.Lock()
+
+
+def candidate_bases() -> list[str]:
+    seen = set()
+    out = []
+    for b in [ROXIE_BASE, *ROXIE_MIRRORS]:
+        if b and b not in seen:
+            seen.add(b)
+            out.append(b)
+    return out
+
+
+def build_headers_for_url(url: str, referer: str | None = None, is_iframe: bool = False) -> dict[str, str]:
+    parsed = urlparse(url)
+    origin = f"{parsed.scheme}://{parsed.netloc}" if parsed.scheme and parsed.netloc else ROXIE_BASE
+    return {
+        "User-Agent": UA,
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
+        "Accept-Language": "en-GB,en-US;q=0.9,en;q=0.8",
+        "Cache-Control": "no-cache",
+        "Pragma": "no-cache",
+        "Referer": referer or f"{origin}/",
+        "Origin": origin,
+        "Sec-Fetch-Dest": "iframe" if is_iframe else "document",
+        "Sec-Fetch-Mode": "navigate",
+        "Sec-Fetch-Site": "same-origin" if referer else "none",
+        "Upgrade-Insecure-Requests": "1",
+    }
+
+
+def build_stream_headers(url: str) -> dict[str, str]:
+    parsed = urlparse(url)
+    origin = f"{parsed.scheme}://{parsed.netloc}" if parsed.scheme and parsed.netloc else ROXIE_BASE
+    return {
+        "User-Agent": UA,
+        "Referer": f"{origin}/",
+        "Origin": origin,
+    }
 
 
 # ==================== HELPERS ====================
@@ -69,7 +112,10 @@ def m3u_attr(val) -> str:
 
 
 def atomic_write(filepath: str, content: str):
-    tmp_file = f"{filepath}.tmp.{os.getpid()}"
+    parent = os.path.dirname(os.path.abspath(filepath))
+    if parent:
+        os.makedirs(parent, exist_ok=True)
+    tmp_file = f"{filepath}.tmp.{os.getpid()}.{threading.get_ident()}"
     with open(tmp_file, "w", encoding="utf-8", newline="\n") as f:
         f.write(content)
     os.replace(tmp_file, filepath)
@@ -100,18 +146,7 @@ def normalize_hex_key(raw: str) -> str:
 
 
 def fetch(session: requests.Session, url: str, referer: str | None = None, is_iframe: bool = False) -> dict:
-    headers = {
-        "User-Agent": UA,
-        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
-        "Accept-Language": "en-US,en;q=0.9",
-        "Cache-Control": "no-cache",
-        "Pragma": "no-cache",
-        "Referer": referer or f"{ROXIE_BASE}/",
-        "Sec-Fetch-Dest": "iframe" if is_iframe else "document",
-        "Sec-Fetch-Mode": "navigate",
-        "Sec-Fetch-Site": "same-origin" if referer else "none",
-        "Upgrade-Insecure-Requests": "1",
-    }
+    headers = build_headers_for_url(url, referer=referer, is_iframe=is_iframe)
     try:
         resp = session.get(url, headers=headers, timeout=25, allow_redirects=True)
         return {"body": resp.text, "code": resp.status_code, "final_url": resp.url or url}
@@ -123,13 +158,13 @@ def check_live_stream_status(url: str, stream_type: str) -> str:
     """
     Used ONLY for LIVE events:
       - 'alive'    : HTTP 200/206 with valid manifest
-      - 'not_found': HTTP 404/410 or HTML 404 page -> EXCLUDE
-      - 'blocked'  : HTTP 403/401/429 or runner timeout -> KEEP (works on residential IP)
+      - 'not_found': HTTP 404/410 or empty/invalid manifest -> EXCLUDE
+      - 'blocked'  : HTTP 403/401/429 or timeout -> KEEP
     """
     try:
         resp = requests.get(
             url,
-            headers=DEFAULT_HEADERS,
+            headers=build_stream_headers(url),
             timeout=8,
             allow_redirects=True,
             stream=True,
@@ -223,7 +258,6 @@ def extract_clearkeys(page_html: str) -> dict[str, str]:
     keys = {}
     searchable = decode_embedded_strings(page_html)
 
-    # 1) Shaka / Dash.js: clearKeys: { "kid": "key", ... }
     for block in re.findall(r"clearkeys?\s*:\s*\{([^}]*)\}", searchable, re.IGNORECASE | re.DOTALL):
         for raw_kid, raw_key in re.findall(
             r'["\']?([0-9a-fA-F-]{32,36})["\']?\s*:\s*["\']([0-9a-fA-F-]{32,36})["\']',
@@ -234,7 +268,6 @@ def extract_clearkeys(page_html: str) -> dict[str, str]:
             if kid and key:
                 keys[kid] = key
 
-    # 2) JW Player: clearkey: { keyId: "...", key: "..." }
     for block in re.findall(r"clearkey\s*:\s*\{([^}]*)\}", searchable, re.IGNORECASE | re.DOTALL):
         m_kid = re.search(r'keyId\s*:\s*["\']([0-9a-fA-F-]{32,36})["\']', block, re.IGNORECASE)
         m_key = re.search(r'\bkey\s*:\s*["\']([0-9a-fA-F-]{32,36})["\']', block, re.IGNORECASE)
@@ -266,21 +299,12 @@ def parse_roxie_time(when_str: str):
     return None
 
 
-def scrape_category(session: requests.Session, slug: str, label: str) -> list[dict]:
-    target_url = f"{ROXIE_BASE}/{slug.lstrip('/')}"
-    page = fetch(session, target_url)
-    if page["code"] != 200 or not page["body"]:
-        return []
-
-    final_path = urlparse(page["final_url"]).path.strip("/")
-    if final_path != slug.strip("/"):
-        return []
-
+def parse_events_from_html(html_body: str, target_url: str, slug: str, label: str) -> list[dict]:
     logo = CATEGORY_LOGOS.get(slug.lower(), CATEGORY_LOGOS["default"])
     events = []
     seen = set()
 
-    soup = BeautifulSoup(page["body"], "html.parser")
+    soup = BeautifulSoup(html_body, "html.parser")
     tables = soup.select("table#eventsTable, table.schedule-table")
     if not tables:
         return []
@@ -289,7 +313,8 @@ def scrape_category(session: requests.Session, slug: str, label: str) -> list[di
         if is_hidden_node(table):
             continue
 
-        for tr in table.select("tbody tr"):
+        rows = table.select("tbody tr") or table.find_all("tr")
+        for tr in rows:
             if is_hidden_node(tr):
                 continue
 
@@ -305,7 +330,6 @@ def scrape_category(session: requests.Session, slug: str, label: str) -> list[di
             raw_href = str(a.get("href") or "").strip()
             if not title or not raw_href or raw_href == "#" or raw_href.lower().startswith("javascript:"):
                 continue
-
             if re.match(r"^(?:no\s+events|tbd|coming\s+soon|test)", title, re.IGNORECASE):
                 continue
 
@@ -339,6 +363,84 @@ def scrape_category(session: requests.Session, slug: str, label: str) -> list[di
     return events
 
 
+def scrape_category_requests(session: requests.Session, slug: str, label: str) -> list[dict]:
+    clean_slug = slug.strip("/")
+    for base in candidate_bases():
+        target_url = f"{base}/{clean_slug}"
+        page = fetch(session, target_url, referer=f"{base}/")
+        if page["code"] != 200 or not page["body"]:
+            continue
+        final_path = urlparse(page["final_url"]).path.strip("/")
+        if final_path != clean_slug:
+            continue
+        events = parse_events_from_html(page["body"], page["final_url"], slug, label)
+        if events:
+            return events
+    return []
+
+
+def scrape_categories_playwright(categories_to_fetch: dict[str, str]) -> dict[str, list[dict]]:
+    if not HAS_PLAYWRIGHT or not categories_to_fetch:
+        return {}
+
+    results = {slug: [] for slug in categories_to_fetch}
+    with sync_playwright() as p:
+        browser = p.chromium.launch(
+            headless=True,
+            args=["--no-sandbox", "--disable-setuid-sandbox", "--disable-blink-features=AutomationControlled"],
+        )
+        context = browser.new_context(
+            user_agent=UA,
+            viewport={"width": 1280, "height": 720},
+            ignore_https_errors=True,
+        )
+        context.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined});")
+        page = context.new_page()
+
+        for slug, label in categories_to_fetch.items():
+            clean_slug = slug.strip("/")
+            for base in candidate_bases():
+                url = f"{base}/{clean_slug}"
+                try:
+                    resp = page.goto(url, wait_until="domcontentloaded", timeout=25000)
+                    page.wait_for_timeout(1200)
+                    status = resp.status if resp else 0
+                    if status != 200:
+                        continue
+                    final_path = urlparse(page.url).path.strip("/")
+                    if final_path != clean_slug:
+                        continue
+                    events = parse_events_from_html(page.content(), page.url, slug, label)
+                    if events:
+                        results[slug] = events
+                        break
+                except Exception as exc:
+                    print(f"[WARN] Playwright category failed on {url}: {exc}")
+                    continue
+
+        browser.close()
+    return results
+
+
+def get_domains_cached(session: requests.Session, roxie_domains_box: dict) -> list[str]:
+    with DOMAIN_LOCK:
+        if roxie_domains_box["domains"] is not None:
+            return roxie_domains_box["domains"]
+
+        domains = []
+        for base in candidate_bases():
+            dpage = fetch(session, f"{base}/domainsz77.txt", referer=f"{base}/")
+            if dpage["code"] == 200 and dpage["body"]:
+                for d in dpage["body"].splitlines():
+                    d = d.strip()
+                    if d and "." in d and " " not in d and "<" not in d:
+                        domains.append(d)
+                if domains:
+                    break
+        roxie_domains_box["domains"] = domains
+        return domains
+
+
 def parse_pages_for_sources(
     pages_html: list[dict],
     session: requests.Session,
@@ -352,8 +454,9 @@ def parse_pages_for_sources(
         searchable = decode_embedded_strings(pg["body"])
         final_url = pg["final_url"]
         page_keys = extract_clearkeys(searchable)
+        headers = build_stream_headers(final_url)
 
-        # 1) DASH (.mpd) + ClearKey — skip keyless Widevine CENC streams (e.g. aiv-cdn.net)
+        # 1) DASH (.mpd) + ClearKey
         mpds = {}
         for u in re.findall(r'https?://[^\s"\'<>]+\.mpd(?:\?[^\s"\'<>]*)?', searchable, re.IGNORECASE):
             mpds[u] = True
@@ -375,7 +478,7 @@ def parse_pages_for_sources(
                     "type": "dash",
                     "url": mpd,
                     "keys": dict(page_keys),
-                    "headers": DEFAULT_HEADERS,
+                    "headers": headers,
                 }
             )
 
@@ -399,7 +502,7 @@ def parse_pages_for_sources(
                     "type": "hls",
                     "url": hls,
                     "keys": {},
-                    "headers": DEFAULT_HEADERS,
+                    "headers": headers,
                 }
             )
 
@@ -410,17 +513,7 @@ def parse_pages_for_sources(
             re.IGNORECASE,
         )
         if rm:
-            if roxie_domains_box["domains"] is None:
-                domains = []
-                dpage = fetch(session, f"{ROXIE_BASE}/domainsz77.txt")
-                if dpage["code"] == 200 and dpage["body"]:
-                    for d in dpage["body"].splitlines():
-                        d = d.strip()
-                        if d and "." in d:
-                            domains.append(d)
-                roxie_domains_box["domains"] = domains
-
-            roxie_domains = roxie_domains_box["domains"]
+            roxie_domains = get_domains_cached(session, roxie_domains_box)
             for stream_path, sub in rm:
                 sub = sub.strip() if sub else "admin"
                 if not roxie_domains:
@@ -452,7 +545,7 @@ def parse_pages_for_sources(
                                 "type": "hls",
                                 "url": dest,
                                 "keys": {},
-                                "headers": DEFAULT_HEADERS,
+                                "headers": headers,
                                 "prevalidated": True,
                             }
                         )
@@ -465,11 +558,10 @@ def parse_pages_for_sources(
                                 "type": "hls",
                                 "url": candidate,
                                 "keys": {},
-                                "headers": DEFAULT_HEADERS,
+                                "headers": headers,
                             }
                         )
 
-    # Apply 404 exclusion ONLY in LIVE; keep all UPCOMING streams intact
     if ev_state != "live":
         for s in candidates:
             s.pop("prevalidated", None)
@@ -519,10 +611,6 @@ def resolve_missing_dash_with_playwright(
     resolve_cache: dict,
     roxie_domains_box: dict,
 ):
-    """
-    Render events in real headless Chromium, click playIframePlayer buttons,
-    and capture /raw/... iframe HTML + ClearKey + .mpd streams.
-    """
     if not HAS_PLAYWRIGHT or not event_items:
         return
 
@@ -534,7 +622,11 @@ def resolve_missing_dash_with_playwright(
             headless=True,
             args=["--no-sandbox", "--disable-setuid-sandbox", "--disable-blink-features=AutomationControlled"],
         )
-        context = browser.new_context(user_agent=UA, viewport={"width": 1280, "height": 720})
+        context = browser.new_context(
+            user_agent=UA,
+            viewport={"width": 1280, "height": 720},
+            ignore_https_errors=True,
+        )
         context.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined});")
         page = context.new_page()
 
@@ -549,16 +641,18 @@ def resolve_missing_dash_with_playwright(
                         try:
                             ctype = (resp.headers.get("content-type") or "").lower()
                             if "text/html" in ctype or "/raw/" in u.lower():
-                                body = resp.text()
-                                if body:
-                                    seen_raw_urls.add(u)
-                                    captured_pages.append({"url": u, "final_url": u, "body": body})
+                                raw = resp.body()
+                                if raw and len(raw) < 2_000_000:
+                                    body = raw.decode("utf-8", errors="ignore")
+                                    if body:
+                                        seen_raw_urls.add(u)
+                                        captured_pages.append({"url": u, "final_url": u, "body": body})
                         except Exception:
                             pass
 
             page.on("response", on_response)
             try:
-                page.goto(ev_url, wait_until="domcontentloaded", timeout=20000)
+                page.goto(ev_url, wait_until="domcontentloaded", timeout=25000)
                 page.wait_for_timeout(1200)
                 captured_pages.append({"url": ev_url, "final_url": page.url, "body": page.content()})
 
@@ -643,15 +737,30 @@ def build_playlist():
     raw_events = []
     stats = {"events": 0, "with_sources": 0, "no_source": 0, "mpd_count": 0, "hls_count": 0, "failures": []}
 
+    missing_cats = {}
     for slug, label in CATEGORIES.items():
-        events = scrape_category(session, slug, label)
-        for e in events:
-            stats["events"] += 1
-            st = event_state(e["start"], now, LIVE_GRACE_MIN, LIVE_MAX_HOURS)
-            if st == "ended":
-                continue
-            e["state"] = st
-            raw_events.append(e)
+        events = scrape_category_requests(session, slug, label)
+        if events:
+            for e in events:
+                stats["events"] += 1
+                st = event_state(e["start"], now, LIVE_GRACE_MIN, LIVE_MAX_HOURS)
+                if st != "ended":
+                    e["state"] = st
+                    raw_events.append(e)
+        else:
+            missing_cats[slug] = label
+
+    if missing_cats and HAS_PLAYWRIGHT:
+        print(f"[INFO] Requests returned 0 for {list(missing_cats.keys())}; trying Playwright...")
+        pw_cats = scrape_categories_playwright(missing_cats)
+        for slug, label in missing_cats.items():
+            events = pw_cats.get(slug, [])
+            for e in events:
+                stats["events"] += 1
+                st = event_state(e["start"], now, LIVE_GRACE_MIN, LIVE_MAX_HOURS)
+                if st != "ended":
+                    e["state"] = st
+                    raw_events.append(e)
 
     unique_urls = {}
     for e in raw_events:
@@ -670,7 +779,6 @@ def build_playlist():
             except Exception as exc:
                 resolve_cache[url] = {"sources": [], "error": str(exc), "sub_codes": {}}
 
-    # Run Playwright fallback on any event that still has 0 ClearKey DASH sources
     needs_pw = [
         (url, unique_urls[url])
         for url, res in resolve_cache.items()
@@ -699,6 +807,11 @@ def build_playlist():
             else:
                 stats["hls_count"] += 1
         all_events.append(e)
+
+    if not all_events and os.path.exists(OUTPUT_M3U) and os.path.getsize(OUTPUT_M3U) > 32:
+        atomic_write(OUTPUT_STATS, json.dumps(stats, indent=2, ensure_ascii=False))
+        print(f"[WARN] 0 resolved events; keeping existing {OUTPUT_M3U}")
+        return
 
     all_events.sort(key=lambda ev: (0 if ev["state"] == "live" else 1, ev["start"]))
 
