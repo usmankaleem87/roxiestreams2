@@ -42,7 +42,6 @@ LIVE_MAX_HOURS = 18
 MAX_WORKERS    = 10
 VERIFY_WORKERS = 16
 FORCE_PW       = os.getenv("FORCE_PW", "0") == "1"
-KEEP_BLOCKED   = os.getenv("KEEP_BLOCKED", "1") == "1"  # 1 = keep 403/401/429 (geo/IP gated), 0 = strict 200/206 only
 
 CATEGORIES = {
     "soccer": "Soccer",
@@ -159,8 +158,8 @@ def fetch(session: requests.Session, url: str, referer: str | None = None, is_if
 
 def probe_stream(src: dict) -> tuple[bool, str]:
     """
-    Verify whether a stream URL is actually working.
-    Returns (is_working, reason).
+    Strictly keep ONLY streams that return HTTP 200/206 with a valid HLS/DASH manifest.
+    Any 401/403/404/410/429/5xx, HTML error page, or network error is rejected.
     """
     url = src["url"]
     stype = src["type"]
@@ -178,17 +177,6 @@ def probe_stream(src: dict) -> tuple[bool, str]:
             stream=True,
         )
         code = resp.status_code
-
-        if code in (404, 410, 400, 405, 500, 502, 503, 504):
-            resp.close()
-            return False, f"http_{code}"
-
-        if code in (401, 403, 429):
-            resp.close()
-            if KEEP_BLOCKED:
-                return True, f"blocked_{code}"
-            return False, f"blocked_{code}"
-
         if code not in (200, 206):
             resp.close()
             return False, f"http_{code}"
@@ -200,14 +188,13 @@ def probe_stream(src: dict) -> tuple[bool, str]:
             return False, "empty_body"
 
         low = text.lower()
-        if "<html" in low or "<!doctype html" in low or "404 not found" in low:
+        if "<html" in low or "<!doctype html" in low or "403 forbidden" in low or "404 not found" in low:
             return False, "html_error"
 
         if stype == "hls":
             if not text.startswith("#EXTM3U"):
                 return False, "invalid_m3u8"
-            # Check that a master playlist has at least one variant/segment reference
-            if "#EXT-X-STREAM-INF" in text or "#EXTINF" in text:
+            if "#EXT-X-STREAM-INF" in text or "#EXTINF" in text or "#EXT-X-TARGETDURATION" in text:
                 return True, "alive_hls"
             return False, "empty_m3u8"
 
@@ -216,18 +203,15 @@ def probe_stream(src: dict) -> tuple[bool, str]:
                 return False, "invalid_mpd"
             return True, "alive_mpd"
 
-        return True, "alive"
-    except requests.Timeout:
-        return (True, "timeout_kept") if KEEP_BLOCKED else (False, "timeout")
-    except Exception:
-        return (True, "err_kept") if KEEP_BLOCKED else (False, "err")
+        return False, "unknown_type"
+    except Exception as exc:
+        return False, f"err:{type(exc).__name__}"
 
 
 def verify_sources(sources: list[dict]) -> list[dict]:
     if not sources:
         return []
 
-    # Deduplicate by URL + sorted keys
     unique = []
     seen = set()
     for s in sources:
@@ -246,13 +230,11 @@ def verify_sources(sources: list[dict]) -> list[dict]:
             try:
                 ok, reason = fut.result()
             except Exception:
-                ok, reason = (KEEP_BLOCKED, "probe_err")
+                ok, reason = False, "probe_err"
             if ok:
                 src["status"] = reason
                 working.append(src)
 
-    # Prefer verified alive streams ahead of blocked/timeout-kept ones
-    working.sort(key=lambda s: (0 if str(s.get("status", "")).startswith("alive") else 1))
     return working
 
 
@@ -508,7 +490,6 @@ def parse_pages_for_sources(
     pages_html: list[dict],
     session: requests.Session,
     roxie_domains_box: dict,
-    ev_state: str,
 ) -> list[dict]:
     candidates = []
     seen_urls = set()
@@ -597,15 +578,10 @@ def parse_pages_for_sources(
                         }
                     )
 
-    if ev_state == "live":
-        return verify_sources(candidates)
-
-    # For upcoming events, still drop keyless DASH and verify reachable manifests if possible
-    filtered = [s for s in candidates if not (s["type"] == "dash" and not s.get("keys"))]
-    return verify_sources(filtered)
+    return verify_sources(candidates)
 
 
-def resolve_event(session: requests.Session, event_url: str, roxie_domains_box: dict, ev_state: str) -> dict:
+def resolve_event(session: requests.Session, event_url: str, roxie_domains_box: dict) -> dict:
     seen_pages = set()
     queue = [(event_url, False)]
     pages_html = []
@@ -629,7 +605,7 @@ def resolve_event(session: requests.Session, event_url: str, roxie_domains_box: 
             if sub_url not in seen_pages:
                 queue.append((sub_url, True))
 
-    sources = parse_pages_for_sources(pages_html, session, roxie_domains_box, ev_state)
+    sources = parse_pages_for_sources(pages_html, session, roxie_domains_box)
     err = "no_working_source" if not sources else None
     return {"sources": sources, "error": err, "sub_codes": debug_sub_codes}
 
@@ -662,7 +638,7 @@ def resolve_missing_dash_with_playwright(
         page = context.new_page()
         page.route("**/*", lambda route: route.abort() if block_re.search(route.request.url) else route.continue_())
 
-        for idx, (ev_url, ev_state) in enumerate(event_items):
+        for idx, (ev_url, _ev_state) in enumerate(event_items):
             captured_pages = []
             seen_raw_urls = set()
 
@@ -724,7 +700,7 @@ def resolve_missing_dash_with_playwright(
             finally:
                 page.remove_listener("response", on_response)
 
-            pw_sources = parse_pages_for_sources(captured_pages, session, roxie_domains_box, ev_state)
+            pw_sources = parse_pages_for_sources(captured_pages, session, roxie_domains_box)
             existing = resolve_cache.get(ev_url, {"sources": [], "error": None, "sub_codes": {}})
             combined = verify_sources([*existing["sources"], *pw_sources])
             existing["sources"] = combined
@@ -785,8 +761,6 @@ def build_playlist():
         "no_source": 0,
         "mpd_count": 0,
         "hls_count": 0,
-        "alive_count": 0,
-        "blocked_kept_count": 0,
         "failures": [],
     }
 
@@ -821,8 +795,8 @@ def build_playlist():
     resolve_cache = {}
     with ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
         futures = {
-            pool.submit(resolve_event, requests.Session(), url, roxie_domains_box, st): url
-            for url, st in unique_urls.items()
+            pool.submit(resolve_event, requests.Session(), url, roxie_domains_box): url
+            for url, _st in unique_urls.items()
         }
         for fut in as_completed(futures):
             url = futures[fut]
@@ -857,16 +831,11 @@ def build_playlist():
                 stats["mpd_count"] += 1
             else:
                 stats["hls_count"] += 1
-            st_tag = str(s.get("status", ""))
-            if st_tag.startswith("alive"):
-                stats["alive_count"] += 1
-            else:
-                stats["blocked_kept_count"] += 1
         all_events.append(e)
 
     if not all_events and os.path.exists(OUTPUT_M3U) and os.path.getsize(OUTPUT_M3U) > 32:
         atomic_write(OUTPUT_STATS, json.dumps(stats, indent=2, ensure_ascii=False))
-        print(f"[WARN] 0 working streams; keeping existing {OUTPUT_M3U}")
+        print(f"[WARN] 0 200/206 working streams; keeping existing {OUTPUT_M3U}")
         return
 
     all_events.sort(key=lambda ev: (0 if ev["state"] == "live" else 1, ev["start"]))
@@ -894,9 +863,8 @@ def build_playlist():
 
     atomic_write(OUTPUT_M3U, "\n".join(m3u_lines) + "\n")
     print(
-        f"OK: {stats['events']} events, {stats['with_sources']} with working streams "
-        f"(alive: {stats['alive_count']}, blocked-kept: {stats['blocked_kept_count']}, "
-        f"MPD: {stats['mpd_count']}, HLS: {stats['hls_count']}), "
+        f"OK: {stats['events']} events, {stats['with_sources']} with 200/206 streams "
+        f"(MPD: {stats['mpd_count']}, HLS: {stats['hls_count']}), "
         f"{stats['no_source']} dropped -> {OUTPUT_M3U}"
     )
 
