@@ -1,30 +1,5 @@
 [
   {
-    "title": "San Antonio Spurs vs New York Knicks",
-    "url": "https://roxiestreams.info/nba-streams-1",
-    "start": 1798218000,
-    "cat": "NBA",
-    "slug": "nba",
-    "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
-    "state": "live",
-    "sources": [
-      {
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
-        "keys": {
-          "abc5b2883121012850ebda05b528c5ec": "e5250924f4b738905f7163a0134587a7"
-        },
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
-        },
-        "status": "alive_mpd"
-      }
-    ],
-    "error": null
-  },
-  {
     "title": "Green Bay Packers vs Chicago Bears",
     "url": "https://roxiestreams.info/nfl-streams-1",
     "start": 1798221600,
@@ -50,31 +25,6 @@
     "error": null
   },
   {
-    "title": "Miami Heat vs Boston Celtics",
-    "url": "https://roxiestreams.info/nba-streams-1",
-    "start": 1798227000,
-    "cat": "NBA",
-    "slug": "nba",
-    "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
-    "state": "live",
-    "sources": [
-      {
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
-        "keys": {
-          "abc5b2883121012850ebda05b528c5ec": "e5250924f4b738905f7163a0134587a7"
-        },
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
-        },
-        "status": "alive_mpd"
-      }
-    ],
-    "error": null
-  },
-  {
     "title": "Buffalo Bills vs Denver Broncos",
     "url": "https://roxiestreams.info/nfl-streams-2",
     "start": 1798234200,
@@ -88,56 +38,6 @@
         "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/72sjo8hygl/out/v1/3079be34d72a4985852d299a02406a0c/cenc.mpd",
         "keys": {
           "d185684e2330de5bea436daa094a5e86": "014f0116154f5bf0050e03a6b0a23157"
-        },
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
-        },
-        "status": "alive_mpd"
-      }
-    ],
-    "error": null
-  },
-  {
-    "title": "Philadelphia 76ers vs Los Angeles Lakers",
-    "url": "https://roxiestreams.info/nba-streams-1",
-    "start": 1798236000,
-    "cat": "NBA",
-    "slug": "nba",
-    "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
-    "state": "live",
-    "sources": [
-      {
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
-        "keys": {
-          "abc5b2883121012850ebda05b528c5ec": "e5250924f4b738905f7163a0134587a7"
-        },
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
-        },
-        "status": "alive_mpd"
-      }
-    ],
-    "error": null
-  },
-  {
-    "title": "Oklahoma City Thunder vs Minnesota Timberwolves",
-    "url": "https://roxiestreams.info/nba-streams-1",
-    "start": 1798246800,
-    "cat": "NBA",
-    "slug": "nba",
-    "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
-    "state": "live",
-    "sources": [
-      {
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
-        "keys": {
-          "abc5b2883121012850ebda05b528c5ec": "e5250924f4b738905f7163a0134587a7"
         },
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
@@ -182,22 +82,8 @@
     "slug": "nba",
     "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
     "state": "upcoming",
-    "sources": [
-      {
-        "type": "dash",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
-        "keys": {
-          "abc5b2883121012850ebda05b528c5ec": "e5250924f4b738905f7163a0134587a7"
-        },
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
-        },
-        "status": "alive_mpd"
-      }
-    ],
-    "error": null
+    "sources": [],
+    "error": "no_source_yet"
   },
   {
     "title": "Aston Villa vs Leeds United",
