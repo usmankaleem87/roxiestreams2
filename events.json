@@ -50,58 +50,6 @@
     "error": null
   },
   {
-    "title": "Tennessee Titans vs Las Vegas Raiders",
-    "url": "https://roxiestreams.info/nfl-streams-7",
-    "start": 1798405500,
-    "cat": "NFL",
-    "slug": "nfl",
-    "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png",
-    "state": "upcoming",
-    "sources": [
-      {
-        "type": "hls",
-        "url": "https://admin2.formaturamaxi.com.br/nfl6.m3u8",
-        "keys": {},
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
-        }
-      },
-      {
-        "type": "hls",
-        "url": "https://admin2.formaturamaxi.com.br/titans.m3u8",
-        "keys": {},
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
-        }
-      },
-      {
-        "type": "hls",
-        "url": "https://admin2.formaturamaxi.com.br/nfl4.m3u8",
-        "keys": {},
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
-        }
-      },
-      {
-        "type": "hls",
-        "url": "https://admin.formaturamaxi.com.br/nfl6.m3u8",
-        "keys": {},
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
-        }
-      }
-    ],
-    "error": null
-  },
-  {
     "title": "San Francisco 49ers vs Kansas City Chiefs",
     "url": "https://roxiestreams.info/nfl-streams-8",
     "start": 1798406700,
