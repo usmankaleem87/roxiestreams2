@@ -114,7 +114,7 @@
     "sources": [
       {
         "type": "hls",
-        "url": "https://admin2.formaturamaxi.com.br/nfl7.m3u8",
+        "url": "https://admin2.formaturamaxi.com.br/nfl6.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
@@ -124,7 +124,7 @@
       },
       {
         "type": "hls",
-        "url": "https://admin2.formaturamaxi.com.br/ctv2.m3u8",
+        "url": "https://admin2.formaturamaxi.com.br/titans.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
@@ -134,7 +134,17 @@
       },
       {
         "type": "hls",
-        "url": "https://admin.formaturamaxi.com.br/nfl7.m3u8",
+        "url": "https://admin2.formaturamaxi.com.br/nfl4.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin.formaturamaxi.com.br/nfl6.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
@@ -156,7 +166,7 @@
     "sources": [
       {
         "type": "hls",
-        "url": "https://admin2.formaturamaxi.com.br/nfl8.m3u8",
+        "url": "https://admin2.formaturamaxi.com.br/nfl5.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
@@ -166,8 +176,40 @@
       },
       {
         "type": "hls",
-        "url": "https://admin.formaturamaxi.com.br/nfl8.m3u8",
+        "url": "https://temp2.formaturamaxi.com.br/nfl.m3u8",
         "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://temp2.formaturamaxi.com.br/now.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin.formaturamaxi.com.br/nfl5.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/72sjo8hygl/out/v1/3079be34d72a4985852d299a02406a0c/cenc.mpd",
+        "keys": {
+          "d185684e2330de5bea436daa094a5e86": "014f0116154f5bf0050e03a6b0a23157"
+        },
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
           "Referer": "https://roxiestreams.info/",
@@ -381,7 +423,7 @@
   },
   {
     "title": "Edmonton Oilers vs Columbus Blue Jackets",
-    "url": "https://roxiestreams.info/nhl-streams-3",
+    "url": "https://roxiestreams.info/nhl-streams-1",
     "start": 1798412400,
     "cat": "NHL",
     "slug": "nhl",
@@ -390,7 +432,7 @@
     "sources": [
       {
         "type": "hls",
-        "url": "https://admin2.formaturamaxi.com.br/nhl3.m3u8",
+        "url": "https://admin2.formaturamaxi.com.br/nhl.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
@@ -400,7 +442,7 @@
       },
       {
         "type": "hls",
-        "url": "https://admin.formaturamaxi.com.br/nhl3.m3u8",
+        "url": "https://admin.formaturamaxi.com.br/nhl.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
@@ -646,7 +688,7 @@
     "sources": [
       {
         "type": "hls",
-        "url": "https://admin2.formaturamaxi.com.br/nfl9.m3u8",
+        "url": "https://admin2.formaturamaxi.com.br/abbiecadabri.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
@@ -656,7 +698,17 @@
       },
       {
         "type": "hls",
-        "url": "https://admin.formaturamaxi.com.br/nfl9.m3u8",
+        "url": "https://admin2.formaturamaxi.com.br/nflalt.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin.formaturamaxi.com.br/abbiecadabri.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
