@@ -1,19 +1,15 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="[LIVE] 2026-12-27 11:00 PM - NFL: NFL RedZone" group-title="NFL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png" live="true",[LIVE] 2026-12-27 11:00 PM - NFL: NFL RedZone
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-28 11:00 PM - Soccer: MarÃ­timo vs Sporting Braga [HLS 1]" group-title="Soccer" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="false",[UPCOMING] 2026-12-28 11:00 PM - Soccer: MarÃ­timo vs Sporting Braga [HLS 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.info/
 #EXTVLCOPT:http-origin=https://roxiestreams.info
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=85f340146e46533b39d1415d90746352:448aafcc613ddfd448f14d9275eda19b
-https://otte.cache.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd
+https://admin2.formaturamaxi.com.br/cbssn.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="[LIVE] 2026-12-28 02:25 AM - NFL: San Francisco 49ers vs Kansas City Chiefs" group-title="NFL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png" live="true",[LIVE] 2026-12-28 02:25 AM - NFL: San Francisco 49ers vs Kansas City Chiefs
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-28 11:00 PM - Soccer: MarÃ­timo vs Sporting Braga [HLS 2]" group-title="Soccer" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="false",[UPCOMING] 2026-12-28 11:00 PM - Soccer: MarÃ­timo vs Sporting Braga [HLS 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.info/
 #EXTVLCOPT:http-origin=https://roxiestreams.info
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d185684e2330de5bea436daa094a5e86:014f0116154f5bf0050e03a6b0a23157
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/72sjo8hygl/out/v1/3079be34d72a4985852d299a02406a0c/cenc.mpd
+https://admin.formaturamaxi.com.br/cbssn.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-29 12:00 AM - NFL: Army vs Virginia Tech [HLS 1]" group-title="NFL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png" live="false",[UPCOMING] 2026-12-29 12:00 AM - NFL: Army vs Virginia Tech [HLS 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
@@ -27,6 +23,30 @@ https://admin2.formaturamaxi.com.br/ncaa.m3u8
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 https://admin.formaturamaxi.com.br/ncaa.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-29 12:00 AM - NHL: Vegas Golden Knights vs Minnesota Wild [HLS 1]" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="false",[UPCOMING] 2026-12-29 12:00 AM - NHL: Vegas Golden Knights vs Minnesota Wild [HLS 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/nhl.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-29 12:00 AM - NHL: Vegas Golden Knights vs Minnesota Wild [HLS 2]" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="false",[UPCOMING] 2026-12-29 12:00 AM - NHL: Vegas Golden Knights vs Minnesota Wild [HLS 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin.formaturamaxi.com.br/nhl.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-29 01:45 AM - Soccer: Porto vs Nacional [HLS 1]" group-title="Soccer" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="false",[UPCOMING] 2026-12-29 01:45 AM - Soccer: Porto vs Nacional [HLS 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/cbssn.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-29 01:45 AM - Soccer: Porto vs Nacional [HLS 2]" group-title="Soccer" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="false",[UPCOMING] 2026-12-29 01:45 AM - Soccer: Porto vs Nacional [HLS 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin.formaturamaxi.com.br/cbssn.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-29 03:00 AM - NFL: Duke vs Arizona [HLS 1]" group-title="NFL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png" live="false",[UPCOMING] 2026-12-29 03:00 AM - NFL: Duke vs Arizona [HLS 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.info/
@@ -39,6 +59,90 @@ https://admin.formaturamaxi.com.br/ncaa2.m3u8
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 https://admin2.formaturamaxi.com.br/ncaa2.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-29 05:00 AM - NHL: Detroit Red Wings vs Buffalo Sabres [HLS 1]" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="false",[UPCOMING] 2026-12-29 05:00 AM - NHL: Detroit Red Wings vs Buffalo Sabres [HLS 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/nhl2.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-29 05:00 AM - NHL: Detroit Red Wings vs Buffalo Sabres [HLS 2]" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="false",[UPCOMING] 2026-12-29 05:00 AM - NHL: Detroit Red Wings vs Buffalo Sabres [HLS 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin.formaturamaxi.com.br/nhl2.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-29 05:00 AM - NHL: Nashville Predators vs Florida Panthers [HLS 1]" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="false",[UPCOMING] 2026-12-29 05:00 AM - NHL: Nashville Predators vs Florida Panthers [HLS 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/nhl3.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-29 05:00 AM - NHL: Nashville Predators vs Florida Panthers [HLS 2]" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="false",[UPCOMING] 2026-12-29 05:00 AM - NHL: Nashville Predators vs Florida Panthers [HLS 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin.formaturamaxi.com.br/nhl3.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-29 05:00 AM - NHL: Edmonton Oilers vs Washington Capitals [HLS 1]" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="false",[UPCOMING] 2026-12-29 05:00 AM - NHL: Edmonton Oilers vs Washington Capitals [HLS 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/nhl4.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-29 05:00 AM - NHL: Edmonton Oilers vs Washington Capitals [HLS 2]" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="false",[UPCOMING] 2026-12-29 05:00 AM - NHL: Edmonton Oilers vs Washington Capitals [HLS 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin.formaturamaxi.com.br/nhl4.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-29 05:00 AM - NHL: Tampa Bay Lightning vs Carolina Hurricanes [HLS 1]" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="false",[UPCOMING] 2026-12-29 05:00 AM - NHL: Tampa Bay Lightning vs Carolina Hurricanes [HLS 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/nhl5.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-29 05:00 AM - NHL: Tampa Bay Lightning vs Carolina Hurricanes [HLS 2]" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="false",[UPCOMING] 2026-12-29 05:00 AM - NHL: Tampa Bay Lightning vs Carolina Hurricanes [HLS 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin.formaturamaxi.com.br/nhl5.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-29 05:30 AM - NBA: New Orleans Pelicans vs Toronto Raptors [HLS 1]" group-title="NBA" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="false",[UPCOMING] 2026-12-29 05:30 AM - NBA: New Orleans Pelicans vs Toronto Raptors [HLS 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/nba.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-29 05:30 AM - NBA: New Orleans Pelicans vs Toronto Raptors [HLS 2]" group-title="NBA" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="false",[UPCOMING] 2026-12-29 05:30 AM - NBA: New Orleans Pelicans vs Toronto Raptors [HLS 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin.formaturamaxi.com.br/nba.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-29 06:00 AM - NBA: Cleveland Cavaliers vs Boston Celtics [HLS 1]" group-title="NBA" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="false",[UPCOMING] 2026-12-29 06:00 AM - NBA: Cleveland Cavaliers vs Boston Celtics [HLS 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/nba2.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-29 06:00 AM - NBA: Cleveland Cavaliers vs Boston Celtics [HLS 2]" group-title="NBA" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="false",[UPCOMING] 2026-12-29 06:00 AM - NBA: Cleveland Cavaliers vs Boston Celtics [HLS 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin.formaturamaxi.com.br/nba2.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-29 06:00 AM - NHL: San Jose Sharks vs Winnipeg Jets [HLS 1]" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="false",[UPCOMING] 2026-12-29 06:00 AM - NHL: San Jose Sharks vs Winnipeg Jets [HLS 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/nhl6.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-29 06:00 AM - NHL: San Jose Sharks vs Winnipeg Jets [HLS 2]" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="false",[UPCOMING] 2026-12-29 06:00 AM - NHL: San Jose Sharks vs Winnipeg Jets [HLS 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin.formaturamaxi.com.br/nhl6.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-29 06:00 AM - Fighting: WWE RAW [HLS 1]" group-title="Fighting" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png" live="false",[UPCOMING] 2026-12-29 06:00 AM - Fighting: WWE RAW [HLS 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.info/
@@ -50,6 +154,54 @@ https://admin2.formaturamaxi.com.br/wwe.m3u8
 #EXTVLCOPT:http-referer=https://roxiestreams.info/
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 https://admin.formaturamaxi.com.br/wwe.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-29 06:15 AM - NFL: New York Giants vs Detroit Lions [HLS 1]" group-title="NFL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png" live="false",[UPCOMING] 2026-12-29 06:15 AM - NFL: New York Giants vs Detroit Lions [HLS 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://temp2.formaturamaxi.com.br/nfl.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-29 06:15 AM - NFL: New York Giants vs Detroit Lions [HLS 2]" group-title="NFL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png" live="false",[UPCOMING] 2026-12-29 06:15 AM - NFL: New York Giants vs Detroit Lions [HLS 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin.formaturamaxi.com.br/nfl.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-29 07:00 AM - NBA: Golden State Warriors vs Phoenix Suns [HLS 1]" group-title="NBA" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="false",[UPCOMING] 2026-12-29 07:00 AM - NBA: Golden State Warriors vs Phoenix Suns [HLS 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/nba3.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-29 07:00 AM - NBA: Golden State Warriors vs Phoenix Suns [HLS 2]" group-title="NBA" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="false",[UPCOMING] 2026-12-29 07:00 AM - NBA: Golden State Warriors vs Phoenix Suns [HLS 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin.formaturamaxi.com.br/nba3.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-29 07:30 AM - NHL: Los Angeles Kings vs Vancouver Canucks [HLS 1]" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="false",[UPCOMING] 2026-12-29 07:30 AM - NHL: Los Angeles Kings vs Vancouver Canucks [HLS 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/nhl7.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-29 07:30 AM - NHL: Los Angeles Kings vs Vancouver Canucks [HLS 2]" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="false",[UPCOMING] 2026-12-29 07:30 AM - NHL: Los Angeles Kings vs Vancouver Canucks [HLS 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin.formaturamaxi.com.br/nhl7.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-29 08:30 AM - NBA: Minnesota Timberwolves vs Denver Nuggets [HLS 1]" group-title="NBA" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="false",[UPCOMING] 2026-12-29 08:30 AM - NBA: Minnesota Timberwolves vs Denver Nuggets [HLS 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/nba4.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-29 08:30 AM - NBA: Minnesota Timberwolves vs Denver Nuggets [HLS 2]" group-title="NBA" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="false",[UPCOMING] 2026-12-29 08:30 AM - NBA: Minnesota Timberwolves vs Denver Nuggets [HLS 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin.formaturamaxi.com.br/nba4.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-29 10:00 PM - Fighting: OKTAGON 100: Jotko vs. Muradov [HLS 1]" group-title="Fighting" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png" live="false",[UPCOMING] 2026-12-29 10:00 PM - Fighting: OKTAGON 100: Jotko vs. Muradov [HLS 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
