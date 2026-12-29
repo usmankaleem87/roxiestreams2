@@ -1,27 +1,5 @@
 [
   {
-    "title": "Benfica vs Sporting CP",
-    "url": "https://roxiestreams.info/soccer-streams-13",
-    "start": 1798577100,
-    "cat": "Soccer",
-    "slug": "soccer",
-    "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
-    "state": "upcoming",
-    "sources": [
-      {
-        "type": "hls",
-        "url": "https://admin2.formaturamaxi.com.br/beines.m3u8",
-        "keys": {},
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
-        }
-      }
-    ],
-    "error": null
-  },
-  {
     "title": "Oklahoma State vs Clemson",
     "url": "https://roxiestreams.info/ncaa-streams-1",
     "start": 1798583400,
