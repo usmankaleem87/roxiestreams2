@@ -1,71 +1,11 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 12:00 AM - NFL: SMU vs UCLA" group-title="NFL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png" live="false",[UPCOMING] 2027-01-01 12:00 AM - NFL: SMU vs UCLA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://roxiestreams.info/
-#EXTVLCOPT:http-origin=https://roxiestreams.info
-https://admin2.formaturamaxi.com.br/ncaa2.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 12:00 AM - NHL: IIHF World Junior - Coverage [HLS 1]" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="false",[UPCOMING] 2027-01-01 12:00 AM - NHL: IIHF World Junior - Coverage [HLS 1]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://roxiestreams.info/
-#EXTVLCOPT:http-origin=https://roxiestreams.info
-https://admin2.formaturamaxi.com.br/nhl9.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 12:00 AM - NHL: IIHF World Junior - Coverage [DASH 2]" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="false",[UPCOMING] 2027-01-01 12:00 AM - NHL: IIHF World Junior - Coverage [DASH 2]
+#EXTINF:-1 tvg-id="" tvg-name="[LIVE] 2027-01-01 12:00 AM - NHL: IIHF World Junior - Coverage" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="true",[LIVE] 2027-01-01 12:00 AM - NHL: IIHF World Junior - Coverage
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.info/
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
-
-#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 12:00 AM - NHL: Pittsburgh Penguins vs Ottawa Senators [HLS 1]" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="false",[UPCOMING] 2027-01-01 12:00 AM - NHL: Pittsburgh Penguins vs Ottawa Senators [HLS 1]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://roxiestreams.info/
-#EXTVLCOPT:http-origin=https://roxiestreams.info
-https://admin2.formaturamaxi.com.br/nhl.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 12:00 AM - NHL: Pittsburgh Penguins vs Ottawa Senators [HLS 2]" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="false",[UPCOMING] 2027-01-01 12:00 AM - NHL: Pittsburgh Penguins vs Ottawa Senators [HLS 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://roxiestreams.info/
-#EXTVLCOPT:http-origin=https://roxiestreams.info
-https://admin.formaturamaxi.com.br/nhl.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 12:00 AM - NHL: Carolina Hurricanes vs Detroit Red Wings [HLS 1]" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="false",[UPCOMING] 2027-01-01 12:00 AM - NHL: Carolina Hurricanes vs Detroit Red Wings [HLS 1]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://roxiestreams.info/
-#EXTVLCOPT:http-origin=https://roxiestreams.info
-https://admin2.formaturamaxi.com.br/nhl2.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 12:00 AM - NHL: Carolina Hurricanes vs Detroit Red Wings [HLS 2]" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="false",[UPCOMING] 2027-01-01 12:00 AM - NHL: Carolina Hurricanes vs Detroit Red Wings [HLS 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://roxiestreams.info/
-#EXTVLCOPT:http-origin=https://roxiestreams.info
-https://admin.formaturamaxi.com.br/nhl2.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 12:00 AM - NHL: Montreal Canadiens vs Tampa Bay Lightning [HLS 1]" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="false",[UPCOMING] 2027-01-01 12:00 AM - NHL: Montreal Canadiens vs Tampa Bay Lightning [HLS 1]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://roxiestreams.info/
-#EXTVLCOPT:http-origin=https://roxiestreams.info
-https://admin2.formaturamaxi.com.br/nhl3.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 12:00 AM - NHL: Montreal Canadiens vs Tampa Bay Lightning [HLS 2]" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="false",[UPCOMING] 2027-01-01 12:00 AM - NHL: Montreal Canadiens vs Tampa Bay Lightning [HLS 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://roxiestreams.info/
-#EXTVLCOPT:http-origin=https://roxiestreams.info
-https://admin.formaturamaxi.com.br/nhl3.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 12:00 AM - NHL: Washington Capitals vs Columbus Blue Jackets [HLS 1]" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="false",[UPCOMING] 2027-01-01 12:00 AM - NHL: Washington Capitals vs Columbus Blue Jackets [HLS 1]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://roxiestreams.info/
-#EXTVLCOPT:http-origin=https://roxiestreams.info
-https://admin2.formaturamaxi.com.br/nhl4.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 12:00 AM - NHL: Washington Capitals vs Columbus Blue Jackets [HLS 2]" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="false",[UPCOMING] 2027-01-01 12:00 AM - NHL: Washington Capitals vs Columbus Blue Jackets [HLS 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://roxiestreams.info/
-#EXTVLCOPT:http-origin=https://roxiestreams.info
-https://admin.formaturamaxi.com.br/nhl4.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 01:00 AM - NBA: Milwaukee Bucks vs Atlanta Hawks [HLS 1]" group-title="NBA" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="false",[UPCOMING] 2027-01-01 01:00 AM - NBA: Milwaukee Bucks vs Atlanta Hawks [HLS 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
@@ -181,17 +121,8 @@ https://admin2.formaturamaxi.com.br/nba8.m3u8
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 https://admin.formaturamaxi.com.br/nba8.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 06:00 AM - NHL: Winnipeg Jets vs Calgary Flames [HLS 1]" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="false",[UPCOMING] 2027-01-01 06:00 AM - NHL: Winnipeg Jets vs Calgary Flames [HLS 1]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://roxiestreams.info/
-#EXTVLCOPT:http-origin=https://roxiestreams.info
-https://admin2.formaturamaxi.com.br/nhl4.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 06:00 AM - NHL: Winnipeg Jets vs Calgary Flames [HLS 2]" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="false",[UPCOMING] 2027-01-01 06:00 AM - NHL: Winnipeg Jets vs Calgary Flames [HLS 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://roxiestreams.info/
-#EXTVLCOPT:http-origin=https://roxiestreams.info
-https://admin.formaturamaxi.com.br/nhl4.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 06:00 AM - NHL: Winnipeg Jets vs Calgary Flames" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="false",[UPCOMING] 2027-01-01 06:00 AM - NHL: Winnipeg Jets vs Calgary Flames
+https://roxiestreams.info/nhl-streams-4
 
 #EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 06:00 AM - Fighting: TNA" group-title="Fighting" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png" live="false",[UPCOMING] 2027-01-01 06:00 AM - Fighting: TNA
 https://roxiestreams.info/ppv-streams-2
