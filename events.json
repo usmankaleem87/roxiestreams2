@@ -1,5 +1,30 @@
 [
   {
+    "title": "IIHF World Junior - Coverage",
+    "url": "https://roxiestreams.info/nhl-streams-9",
+    "start": 1798743600,
+    "cat": "NHL",
+    "slug": "nhl",
+    "logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png",
+    "state": "live",
+    "sources": [
+      {
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+        "keys": {
+          "14eeabf30c14b7fbf3008c03099ce011": "17d2ac8dbc5429bd70af3433aa12158d"
+        },
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
+        },
+        "status": "alive_mpd"
+      }
+    ],
+    "error": null
+  },
+  {
     "title": "Baylor vs Missouri",
     "url": "https://roxiestreams.info/ncaa-streams-1",
     "start": 1798763400,
@@ -100,8 +125,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       },
       {
@@ -110,8 +135,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       }
     ],
@@ -140,6 +165,18 @@
         "type": "hls",
         "url": "https://admin2.formaturamaxi.com.br/nflalt.m3u8",
         "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "dash",
+        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+        "keys": {
+          "385ceb9714b75e0cef61254f80b31002": "18dce92a2891fee68d21ede5173230f8"
+        },
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
           "Referer": "https://roxiestreams.info/",
@@ -175,8 +212,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       }
     ],
@@ -184,7 +221,7 @@
   },
   {
     "title": "Millwall vs Wolves",
-    "url": "https://roxiestreams.info/soccer-streams-1",
+    "url": "https://roxiestreams.su/soccer-streams-1",
     "start": 1798806600,
     "cat": "Soccer",
     "slug": "soccer",
@@ -197,8 +234,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       },
       {
@@ -207,8 +244,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       }
     ],
@@ -216,7 +253,7 @@
   },
   {
     "title": "AFC Wimbledon vs Peterborough",
-    "url": "https://roxiestreams.info/soccer-streams-2",
+    "url": "https://roxiestreams.su/soccer-streams-2",
     "start": 1798815600,
     "cat": "Soccer",
     "slug": "soccer",
@@ -229,8 +266,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       },
       {
@@ -239,8 +276,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       },
       {
@@ -249,8 +286,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       }
     ],
@@ -258,7 +295,7 @@
   },
   {
     "title": "Birmingham City vs Portsmouth",
-    "url": "https://roxiestreams.info/soccer-streams-3",
+    "url": "https://roxiestreams.su/soccer-streams-3",
     "start": 1798815600,
     "cat": "Soccer",
     "slug": "soccer",
@@ -271,8 +308,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       },
       {
@@ -281,8 +318,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       },
       {
@@ -291,8 +328,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       }
     ],
@@ -300,7 +337,7 @@
   },
   {
     "title": "West Bromwich vs Stoke City",
-    "url": "https://roxiestreams.info/soccer-streams-4",
+    "url": "https://roxiestreams.su/soccer-streams-4",
     "start": 1798815600,
     "cat": "Soccer",
     "slug": "soccer",
@@ -313,8 +350,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       },
       {
@@ -323,8 +360,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       },
       {
@@ -333,8 +370,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       }
     ],
@@ -342,7 +379,7 @@
   },
   {
     "title": "Accrington Stanley vs Shrewsbury Town",
-    "url": "https://roxiestreams.info/soccer-streams-5",
+    "url": "https://roxiestreams.su/soccer-streams-5",
     "start": 1798815600,
     "cat": "Soccer",
     "slug": "soccer",
@@ -355,8 +392,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       },
       {
@@ -365,8 +402,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       }
     ],
@@ -374,7 +411,7 @@
   },
   {
     "title": "Norwich City vs Lincoln City",
-    "url": "https://roxiestreams.info/soccer-streams-6",
+    "url": "https://roxiestreams.su/soccer-streams-6",
     "start": 1798815600,
     "cat": "Soccer",
     "slug": "soccer",
@@ -387,8 +424,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       },
       {
@@ -397,8 +434,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       }
     ],
@@ -406,7 +443,7 @@
   },
   {
     "title": "Wrexham vs Bolton Wanderers",
-    "url": "https://roxiestreams.info/soccer-streams-7",
+    "url": "https://roxiestreams.su/soccer-streams-7",
     "start": 1798815600,
     "cat": "Soccer",
     "slug": "soccer",
@@ -419,8 +456,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       },
       {
@@ -429,8 +466,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       },
       {
@@ -439,8 +476,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       }
     ],
@@ -448,7 +485,7 @@
   },
   {
     "title": "Bristol City vs West Ham",
-    "url": "https://roxiestreams.info/soccer-streams-1",
+    "url": "https://roxiestreams.su/soccer-streams-1",
     "start": 1798815600,
     "cat": "Soccer",
     "slug": "soccer",
@@ -461,8 +498,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       },
       {
@@ -471,8 +508,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       }
     ],
@@ -480,7 +517,7 @@
   },
   {
     "title": "Middlesbrough vs Preston North End",
-    "url": "https://roxiestreams.info/soccer-streams-8",
+    "url": "https://roxiestreams.su/soccer-streams-8",
     "start": 1798815600,
     "cat": "Soccer",
     "slug": "soccer",
@@ -493,8 +530,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       },
       {
@@ -503,8 +540,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       }
     ],
@@ -512,7 +549,7 @@
   },
   {
     "title": "Crewe Alexandra vs Oldham Athletic",
-    "url": "https://roxiestreams.info/soccer-streams-9",
+    "url": "https://roxiestreams.su/soccer-streams-9",
     "start": 1798815600,
     "cat": "Soccer",
     "slug": "soccer",
@@ -525,8 +562,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       },
       {
@@ -535,8 +572,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       }
     ],
@@ -544,7 +581,7 @@
   },
   {
     "title": "Port Vale vs Fleetwood Town",
-    "url": "https://roxiestreams.info/soccer-streams-10",
+    "url": "https://roxiestreams.su/soccer-streams-10",
     "start": 1798815600,
     "cat": "Soccer",
     "slug": "soccer",
@@ -557,8 +594,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       },
       {
@@ -567,8 +604,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       }
     ],
@@ -576,7 +613,7 @@
   },
   {
     "title": "Al Nassr vs Al Hilal",
-    "url": "https://roxiestreams.info/soccer-streams-11",
+    "url": "https://roxiestreams.su/soccer-streams-11",
     "start": 1798821000,
     "cat": "Soccer",
     "slug": "soccer",
@@ -589,8 +626,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       },
       {
@@ -599,8 +636,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       }
     ],
@@ -608,7 +645,7 @@
   },
   {
     "title": "Burnley vs Sheffield United",
-    "url": "https://roxiestreams.info/soccer-streams-12",
+    "url": "https://roxiestreams.su/soccer-streams-12",
     "start": 1798824600,
     "cat": "Soccer",
     "slug": "soccer",
@@ -621,8 +658,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       },
       {
@@ -631,8 +668,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       }
     ],
@@ -640,7 +677,7 @@
   },
   {
     "title": "Leeds vs Everton",
-    "url": "https://roxiestreams.info/soccer-streams-13",
+    "url": "https://roxiestreams.su/soccer-streams-13",
     "start": 1798833600,
     "cat": "Soccer",
     "slug": "soccer",
@@ -653,8 +690,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       },
       {
@@ -663,8 +700,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       }
     ],
@@ -685,8 +722,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       },
       {
@@ -695,8 +732,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       },
       {
@@ -705,8 +742,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       }
     ],
@@ -727,8 +764,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       },
       {
@@ -737,8 +774,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       }
     ],
@@ -759,8 +796,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       },
       {
@@ -769,8 +806,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       }
     ],
@@ -791,8 +828,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       },
       {
@@ -801,8 +838,8 @@
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
+          "Referer": "https://roxiestreams.su/",
+          "Origin": "https://roxiestreams.su"
         }
       }
     ],
