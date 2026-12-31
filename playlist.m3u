@@ -1,28 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-31 10:00 PM - Soccer: Al Ittihad vs Al Taawon [HLS 1]" group-title="Soccer" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="false",[UPCOMING] 2026-12-31 10:00 PM - Soccer: Al Ittihad vs Al Taawon [HLS 1]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://roxiestreams.info/
-#EXTVLCOPT:http-origin=https://roxiestreams.info
-https://admin2.formaturamaxi.com.br/fsp.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-31 10:00 PM - Soccer: Al Ittihad vs Al Taawon [HLS 2]" group-title="Soccer" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="false",[UPCOMING] 2026-12-31 10:00 PM - Soccer: Al Ittihad vs Al Taawon [HLS 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://roxiestreams.info/
-#EXTVLCOPT:http-origin=https://roxiestreams.info
-https://admin.formaturamaxi.com.br/fsp.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-31 10:00 PM - NFL: Florida vs Nebraska [HLS 1]" group-title="NFL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png" live="false",[UPCOMING] 2026-12-31 10:00 PM - NFL: Florida vs Nebraska [HLS 1]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://roxiestreams.info/
-#EXTVLCOPT:http-origin=https://roxiestreams.info
-https://admin.formaturamaxi.com.br/ncaa.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-31 10:00 PM - NFL: Florida vs Nebraska [HLS 2]" group-title="NFL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png" live="false",[UPCOMING] 2026-12-31 10:00 PM - NFL: Florida vs Nebraska [HLS 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://roxiestreams.info/
-#EXTVLCOPT:http-origin=https://roxiestreams.info
-https://admin2.formaturamaxi.com.br/ncaa.m3u8
-
 #EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2026-12-31 11:00 PM - NBA: San Antonio Spurs vs Charlotte Hornets [HLS 1]" group-title="NBA" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="false",[UPCOMING] 2026-12-31 11:00 PM - NBA: San Antonio Spurs vs Charlotte Hornets [HLS 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.info/
@@ -151,17 +127,8 @@ https://admin2.formaturamaxi.com.br/nhl5.m3u8
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 https://admin.formaturamaxi.com.br/nhl5.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 01:45 AM - NFL: USC vs Ole Miss [HLS 1]" group-title="NFL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png" live="false",[UPCOMING] 2027-01-01 01:45 AM - NFL: USC vs Ole Miss [HLS 1]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://roxiestreams.info/
-#EXTVLCOPT:http-origin=https://roxiestreams.info
-https://admin.formaturamaxi.com.br/ncaa.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 01:45 AM - NFL: USC vs Ole Miss [HLS 2]" group-title="NFL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png" live="false",[UPCOMING] 2027-01-01 01:45 AM - NFL: USC vs Ole Miss [HLS 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://roxiestreams.info/
-#EXTVLCOPT:http-origin=https://roxiestreams.info
-https://admin2.formaturamaxi.com.br/ncaa.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 01:45 AM - NFL: USC vs Ole Miss" group-title="NFL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png" live="false",[UPCOMING] 2027-01-01 01:45 AM - NFL: USC vs Ole Miss
+https://roxiestreams.info/ncaa-streams-1
 
 #EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 02:00 AM - NBA: Denver Nuggets vs Minnesota Timberwolves [HLS 1]" group-title="NBA" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="false",[UPCOMING] 2027-01-01 02:00 AM - NBA: Denver Nuggets vs Minnesota Timberwolves [HLS 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
@@ -199,17 +166,8 @@ https://admin2.formaturamaxi.com.br/nhl6.m3u8
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 https://admin.formaturamaxi.com.br/nhl6.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 05:30 AM - NFL: Baylor vs Missouri [HLS 1]" group-title="NFL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png" live="false",[UPCOMING] 2027-01-01 05:30 AM - NFL: Baylor vs Missouri [HLS 1]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://roxiestreams.info/
-#EXTVLCOPT:http-origin=https://roxiestreams.info
-https://admin.formaturamaxi.com.br/ncaa.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 05:30 AM - NFL: Baylor vs Missouri [HLS 2]" group-title="NFL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png" live="false",[UPCOMING] 2027-01-01 05:30 AM - NFL: Baylor vs Missouri [HLS 2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://roxiestreams.info/
-#EXTVLCOPT:http-origin=https://roxiestreams.info
-https://admin2.formaturamaxi.com.br/ncaa.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 05:30 AM - NFL: Baylor vs Missouri" group-title="NFL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png" live="false",[UPCOMING] 2027-01-01 05:30 AM - NFL: Baylor vs Missouri
+https://roxiestreams.info/ncaa-streams-1
 
 #EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 06:00 AM - NBA: Los Angeles Lakers vs New Orleans Pelicans [HLS 1]" group-title="NBA" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="false",[UPCOMING] 2027-01-01 06:00 AM - NBA: Los Angeles Lakers vs New Orleans Pelicans [HLS 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
