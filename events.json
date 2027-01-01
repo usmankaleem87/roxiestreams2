@@ -42,7 +42,7 @@
     "sources": [
       {
         "type": "hls",
-        "url": "https://admin2.formaturamaxi.com.br/plus.m3u8",
+        "url": "https://admin2.formaturamaxi.com.br/peter.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
@@ -52,7 +52,7 @@
       },
       {
         "type": "hls",
-        "url": "https://admin.formaturamaxi.com.br/plus.m3u8",
+        "url": "https://admin.formaturamaxi.com.br/peter.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
@@ -74,7 +74,7 @@
     "sources": [
       {
         "type": "hls",
-        "url": "https://admin2.formaturamaxi.com.br/foot.m3u8",
+        "url": "https://admin2.formaturamaxi.com.br/birm.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
@@ -84,17 +84,7 @@
       },
       {
         "type": "hls",
-        "url": "https://admin2.formaturamaxi.com.br/sky2.m3u8",
-        "keys": {},
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
-        }
-      },
-      {
-        "type": "hls",
-        "url": "https://admin.formaturamaxi.com.br/foot.m3u8",
+        "url": "https://admin.formaturamaxi.com.br/birm.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
@@ -116,7 +106,7 @@
     "sources": [
       {
         "type": "hls",
-        "url": "https://admin2.formaturamaxi.com.br/main.m3u8",
+        "url": "https://admin2.formaturamaxi.com.br/plus.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
@@ -126,17 +116,7 @@
       },
       {
         "type": "hls",
-        "url": "https://admin2.formaturamaxi.com.br/now4.m3u8",
-        "keys": {},
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
-        }
-      },
-      {
-        "type": "hls",
-        "url": "https://admin.formaturamaxi.com.br/main.m3u8",
+        "url": "https://admin.formaturamaxi.com.br/plus.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
@@ -190,7 +170,7 @@
     "sources": [
       {
         "type": "hls",
-        "url": "https://admin2.formaturamaxi.com.br/celtic.m3u8",
+        "url": "https://admin2.formaturamaxi.com.br/norwich.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
@@ -200,7 +180,7 @@
       },
       {
         "type": "hls",
-        "url": "https://admin.formaturamaxi.com.br/celtic.m3u8",
+        "url": "https://admin.formaturamaxi.com.br/norwich.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
@@ -222,7 +202,7 @@
     "sources": [
       {
         "type": "hls",
-        "url": "https://admin2.formaturamaxi.com.br/liverpool.m3u8",
+        "url": "https://admin2.formaturamaxi.com.br/wrexham.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
@@ -232,17 +212,7 @@
       },
       {
         "type": "hls",
-        "url": "https://admin2.formaturamaxi.com.br/now.m3u8",
-        "keys": {},
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
-        }
-      },
-      {
-        "type": "hls",
-        "url": "https://admin.formaturamaxi.com.br/liverpool.m3u8",
+        "url": "https://admin.formaturamaxi.com.br/wrexham.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
@@ -296,7 +266,7 @@
     "sources": [
       {
         "type": "hls",
-        "url": "https://admin2.formaturamaxi.com.br/usa.m3u8",
+        "url": "https://admin2.formaturamaxi.com.br/middle.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
@@ -306,7 +276,7 @@
       },
       {
         "type": "hls",
-        "url": "https://admin2.formaturamaxi.com.br/prem.m3u8",
+        "url": "https://admin.formaturamaxi.com.br/middle.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
@@ -328,7 +298,7 @@
     "sources": [
       {
         "type": "hls",
-        "url": "https://admin2.formaturamaxi.com.br/ply.m3u8",
+        "url": "https://admin2.formaturamaxi.com.br/oldham.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
@@ -338,7 +308,7 @@
       },
       {
         "type": "hls",
-        "url": "https://admin.formaturamaxi.com.br/ply.m3u8",
+        "url": "https://admin.formaturamaxi.com.br/oldham.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
@@ -360,7 +330,7 @@
     "sources": [
       {
         "type": "hls",
-        "url": "https://admin2.formaturamaxi.com.br/cbssn.m3u8",
+        "url": "https://admin2.formaturamaxi.com.br/port.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
@@ -370,7 +340,39 @@
       },
       {
         "type": "hls",
-        "url": "https://admin.formaturamaxi.com.br/cbssn.m3u8",
+        "url": "https://admin.formaturamaxi.com.br/port.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      }
+    ],
+    "error": null
+  },
+  {
+    "title": "Southampton vs Cardiff",
+    "url": "https://roxiestreams.info/soccer-streams-14",
+    "start": 1798815600,
+    "cat": "Soccer",
+    "slug": "soccer",
+    "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
+    "state": "upcoming",
+    "sources": [
+      {
+        "type": "hls",
+        "url": "https://admin2.formaturamaxi.com.br/south.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin.formaturamaxi.com.br/south.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
@@ -424,17 +426,7 @@
     "sources": [
       {
         "type": "hls",
-        "url": "https://admin2.formaturamaxi.com.br/prem.m3u8",
-        "keys": {},
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
-        }
-      },
-      {
-        "type": "hls",
-        "url": "https://admin2.formaturamaxi.com.br/usa.m3u8",
+        "url": "https://admin.formaturamaxi.com.br/fs2.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
@@ -456,7 +448,7 @@
     "sources": [
       {
         "type": "hls",
-        "url": "https://admin.formaturamaxi.com.br/ncaa.m3u8",
+        "url": "https://admin2.formaturamaxi.com.br/ncaa.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
@@ -466,7 +458,7 @@
       },
       {
         "type": "hls",
-        "url": "https://admin2.formaturamaxi.com.br/ncaa.m3u8",
+        "url": "https://admin.formaturamaxi.com.br/ncaa.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
@@ -520,16 +512,6 @@
     "sources": [
       {
         "type": "hls",
-        "url": "https://admin2.formaturamaxi.com.br/nhl.m3u8",
-        "keys": {},
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
-          "Referer": "https://roxiestreams.info/",
-          "Origin": "https://roxiestreams.info"
-        }
-      },
-      {
-        "type": "hls",
         "url": "https://admin.formaturamaxi.com.br/nhl.m3u8",
         "keys": {},
         "headers": {
@@ -552,7 +534,7 @@
     "sources": [
       {
         "type": "hls",
-        "url": "https://admin2.formaturamaxi.com.br/bein.m3u8",
+        "url": "https://admin2.formaturamaxi.com.br/main.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
@@ -562,7 +544,7 @@
       },
       {
         "type": "hls",
-        "url": "https://admin2.formaturamaxi.com.br/beines.m3u8",
+        "url": "https://admin2.formaturamaxi.com.br/usa.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
@@ -659,6 +641,16 @@
       {
         "type": "hls",
         "url": "https://admin2.formaturamaxi.com.br/ncaa2.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin.formaturamaxi.com.br/ncaa2.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
@@ -786,6 +778,16 @@
       },
       {
         "type": "hls",
+        "url": "https://admin2.formaturamaxi.com.br/nhl2.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
         "url": "https://admin.formaturamaxi.com.br/nhl5.m3u8",
         "keys": {},
         "headers": {
@@ -895,7 +897,7 @@
   },
   {
     "title": "Texas vs Wake Forest",
-    "url": "https://roxiestreams.info/ncaa-streams-3",
+    "url": "https://roxiestreams.info/ncaa-streams-2",
     "start": 1798851600,
     "cat": "NFL",
     "slug": "nfl",
@@ -904,7 +906,17 @@
     "sources": [
       {
         "type": "hls",
-        "url": "https://admin.formaturamaxi.com.br/ncaa3.m3u8",
+        "url": "https://admin2.formaturamaxi.com.br/ncaa2.m3u8",
+        "keys": {},
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+          "Referer": "https://roxiestreams.info/",
+          "Origin": "https://roxiestreams.info"
+        }
+      },
+      {
+        "type": "hls",
+        "url": "https://admin.formaturamaxi.com.br/ncaa2.m3u8",
         "keys": {},
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
