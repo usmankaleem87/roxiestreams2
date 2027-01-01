@@ -1,41 +1,27 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="[LIVE] 2027-01-01 06:15 AM - NFL: Baltimore Ravens vs Cincinnati Bengals" group-title="NFL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png" live="true",[LIVE] 2027-01-01 06:15 AM - NFL: Baltimore Ravens vs Cincinnati Bengals
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://roxiestreams.info/
-#EXTVLCOPT:http-origin=https://roxiestreams.info
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-
 #EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 05:30 PM - Soccer: Millwall vs Wolves [HLS 1]" group-title="Soccer" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="false",[UPCOMING] 2027-01-01 05:30 PM - Soccer: Millwall vs Wolves [HLS 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.info/
 #EXTVLCOPT:http-origin=https://roxiestreams.info
-https://admin2.formaturamaxi.com.br/fsp.m3u8
+https://admin2.formaturamaxi.com.br/cbssn.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 05:30 PM - Soccer: Millwall vs Wolves [HLS 2]" group-title="Soccer" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="false",[UPCOMING] 2027-01-01 05:30 PM - Soccer: Millwall vs Wolves [HLS 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.info/
 #EXTVLCOPT:http-origin=https://roxiestreams.info
-https://admin.formaturamaxi.com.br/fsp.m3u8
+https://admin.formaturamaxi.com.br/cbssn.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 08:00 PM - Soccer: AFC Wimbledon vs Peterborough [HLS 1]" group-title="Soccer" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="false",[UPCOMING] 2027-01-01 08:00 PM - Soccer: AFC Wimbledon vs Peterborough [HLS 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.info/
 #EXTVLCOPT:http-origin=https://roxiestreams.info
-https://admin2.formaturamaxi.com.br/now5.m3u8
+https://admin2.formaturamaxi.com.br/plus.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 08:00 PM - Soccer: AFC Wimbledon vs Peterborough [HLS 2]" group-title="Soccer" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="false",[UPCOMING] 2027-01-01 08:00 PM - Soccer: AFC Wimbledon vs Peterborough [HLS 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.info/
 #EXTVLCOPT:http-origin=https://roxiestreams.info
-https://admin2.formaturamaxi.com.br/golf.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 08:00 PM - Soccer: AFC Wimbledon vs Peterborough [HLS 3]" group-title="Soccer" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="false",[UPCOMING] 2027-01-01 08:00 PM - Soccer: AFC Wimbledon vs Peterborough [HLS 3]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://roxiestreams.info/
-#EXTVLCOPT:http-origin=https://roxiestreams.info
-https://admin.formaturamaxi.com.br/now5.m3u8
+https://admin.formaturamaxi.com.br/plus.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 08:00 PM - Soccer: Birmingham City vs Portsmouth [HLS 1]" group-title="Soccer" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="false",[UPCOMING] 2027-01-01 08:00 PM - Soccer: Birmingham City vs Portsmouth [HLS 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
@@ -77,13 +63,13 @@ https://admin.formaturamaxi.com.br/main.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.info/
 #EXTVLCOPT:http-origin=https://roxiestreams.info
-https://admin2.formaturamaxi.com.br/plus.m3u8
+https://admin2.formaturamaxi.com.br/football.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 08:00 PM - Soccer: Accrington Stanley vs Shrewsbury Town [HLS 2]" group-title="Soccer" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="false",[UPCOMING] 2027-01-01 08:00 PM - Soccer: Accrington Stanley vs Shrewsbury Town [HLS 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.info/
 #EXTVLCOPT:http-origin=https://roxiestreams.info
-https://admin.formaturamaxi.com.br/plus.m3u8
+https://admin.formaturamaxi.com.br/football.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 08:00 PM - Soccer: Norwich City vs Lincoln City [HLS 1]" group-title="Soccer" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="false",[UPCOMING] 2027-01-01 08:00 PM - Soccer: Norwich City vs Lincoln City [HLS 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
@@ -119,13 +105,13 @@ https://admin.formaturamaxi.com.br/liverpool.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.info/
 #EXTVLCOPT:http-origin=https://roxiestreams.info
-https://admin2.formaturamaxi.com.br/fsp.m3u8
+https://admin2.formaturamaxi.com.br/cbssn.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 08:00 PM - Soccer: Bristol City vs West Ham [HLS 2]" group-title="Soccer" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="false",[UPCOMING] 2027-01-01 08:00 PM - Soccer: Bristol City vs West Ham [HLS 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.info/
 #EXTVLCOPT:http-origin=https://roxiestreams.info
-https://admin.formaturamaxi.com.br/fsp.m3u8
+https://admin.formaturamaxi.com.br/cbssn.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 08:00 PM - Soccer: Middlesbrough vs Preston North End [HLS 1]" group-title="Soccer" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="false",[UPCOMING] 2027-01-01 08:00 PM - Soccer: Middlesbrough vs Preston North End [HLS 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
@@ -163,6 +149,18 @@ https://admin2.formaturamaxi.com.br/cbssn.m3u8
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 https://admin.formaturamaxi.com.br/cbssn.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 08:00 PM - Motorsports: Tulsa Shootout [HLS 1]" group-title="Motorsports" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/f1.png" live="false",[UPCOMING] 2027-01-01 08:00 PM - Motorsports: Tulsa Shootout [HLS 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/flo.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 08:00 PM - Motorsports: Tulsa Shootout [HLS 2]" group-title="Motorsports" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/f1.png" live="false",[UPCOMING] 2027-01-01 08:00 PM - Motorsports: Tulsa Shootout [HLS 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin.formaturamaxi.com.br/flo.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 09:30 PM - Soccer: Al Nassr vs Al Hilal [HLS 1]" group-title="Soccer" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="false",[UPCOMING] 2027-01-01 09:30 PM - Soccer: Al Nassr vs Al Hilal [HLS 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.info/
@@ -175,17 +173,41 @@ https://admin2.formaturamaxi.com.br/prem.m3u8
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 https://admin2.formaturamaxi.com.br/usa.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 10:00 PM - NFL: Iowa vs Notre Dame [HLS 1]" group-title="NFL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png" live="false",[UPCOMING] 2027-01-01 10:00 PM - NFL: Iowa vs Notre Dame [HLS 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin.formaturamaxi.com.br/ncaa.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 10:00 PM - NFL: Iowa vs Notre Dame [HLS 2]" group-title="NFL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png" live="false",[UPCOMING] 2027-01-01 10:00 PM - NFL: Iowa vs Notre Dame [HLS 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/ncaa.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 10:30 PM - Soccer: Burnley vs Sheffield United [HLS 1]" group-title="Soccer" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="false",[UPCOMING] 2027-01-01 10:30 PM - Soccer: Burnley vs Sheffield United [HLS 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.info/
 #EXTVLCOPT:http-origin=https://roxiestreams.info
-https://admin2.formaturamaxi.com.br/foot.m3u8
+https://admin2.formaturamaxi.com.br/football.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-01 10:30 PM - Soccer: Burnley vs Sheffield United [HLS 2]" group-title="Soccer" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="false",[UPCOMING] 2027-01-01 10:30 PM - Soccer: Burnley vs Sheffield United [HLS 2]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.info/
 #EXTVLCOPT:http-origin=https://roxiestreams.info
-https://admin.formaturamaxi.com.br/foot.m3u8
+https://admin.formaturamaxi.com.br/football.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-02 12:00 AM - NHL: Florida Panthers vs Nashville Predators [HLS 1]" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="false",[UPCOMING] 2027-01-02 12:00 AM - NHL: Florida Panthers vs Nashville Predators [HLS 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/nhl.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-02 12:00 AM - NHL: Florida Panthers vs Nashville Predators [HLS 2]" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="false",[UPCOMING] 2027-01-02 12:00 AM - NHL: Florida Panthers vs Nashville Predators [HLS 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin.formaturamaxi.com.br/nhl.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-02 01:00 AM - Soccer: Leeds vs Everton [HLS 1]" group-title="Soccer" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="false",[UPCOMING] 2027-01-02 01:00 AM - Soccer: Leeds vs Everton [HLS 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
@@ -198,6 +220,18 @@ https://admin2.formaturamaxi.com.br/bein.m3u8
 #EXTVLCOPT:http-referer=https://roxiestreams.info/
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 https://admin2.formaturamaxi.com.br/beines.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-02 01:00 AM - NHL: Boston Bruins vs Chicago Blackhawks [HLS 1]" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="false",[UPCOMING] 2027-01-02 01:00 AM - NHL: Boston Bruins vs Chicago Blackhawks [HLS 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/nhl2.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-02 01:00 AM - NHL: Boston Bruins vs Chicago Blackhawks [HLS 2]" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="false",[UPCOMING] 2027-01-02 01:00 AM - NHL: Boston Bruins vs Chicago Blackhawks [HLS 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin.formaturamaxi.com.br/nhl2.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-02 01:45 AM - Fighting: AEW: New Years Smash [HLS 1]" group-title="Fighting" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png" live="false",[UPCOMING] 2027-01-02 01:45 AM - Fighting: AEW: New Years Smash [HLS 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
@@ -217,6 +251,102 @@ https://admin2.formaturamaxi.com.br/aewalt.m3u8
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 https://admin.formaturamaxi.com.br/aew.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-02 02:00 AM - NFL: BYU vs Georgia" group-title="NFL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png" live="false",[UPCOMING] 2027-01-02 02:00 AM - NFL: BYU vs Georgia
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/ncaa2.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-02 02:00 AM - NHL: New Jersey Devils vs Anaheim Ducks [HLS 1]" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="false",[UPCOMING] 2027-01-02 02:00 AM - NHL: New Jersey Devils vs Anaheim Ducks [HLS 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/nhl3.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-02 02:00 AM - NHL: New Jersey Devils vs Anaheim Ducks [HLS 2]" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="false",[UPCOMING] 2027-01-02 02:00 AM - NHL: New Jersey Devils vs Anaheim Ducks [HLS 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin.formaturamaxi.com.br/nhl3.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-02 02:00 AM - NHL: Philadelphia Flyers vs San Jose Sharks [HLS 1]" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="false",[UPCOMING] 2027-01-02 02:00 AM - NHL: Philadelphia Flyers vs San Jose Sharks [HLS 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/nhl4.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-02 02:00 AM - NHL: Philadelphia Flyers vs San Jose Sharks [HLS 2]" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="false",[UPCOMING] 2027-01-02 02:00 AM - NHL: Philadelphia Flyers vs San Jose Sharks [HLS 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin.formaturamaxi.com.br/nhl4.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-02 03:00 AM - NBA: San Antonio Spurs vs Washington Wizards [HLS 1]" group-title="NBA" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="false",[UPCOMING] 2027-01-02 03:00 AM - NBA: San Antonio Spurs vs Washington Wizards [HLS 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/nba.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-02 03:00 AM - NBA: San Antonio Spurs vs Washington Wizards [HLS 2]" group-title="NBA" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="false",[UPCOMING] 2027-01-02 03:00 AM - NBA: San Antonio Spurs vs Washington Wizards [HLS 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin.formaturamaxi.com.br/nba.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-02 04:00 AM - NHL: Minnesota Wild vs Pittsburgh Penguins [HLS 1]" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="false",[UPCOMING] 2027-01-02 04:00 AM - NHL: Minnesota Wild vs Pittsburgh Penguins [HLS 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/nhl5.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-02 04:00 AM - NHL: Minnesota Wild vs Pittsburgh Penguins [HLS 2]" group-title="NHL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nhl.png" live="false",[UPCOMING] 2027-01-02 04:00 AM - NHL: Minnesota Wild vs Pittsburgh Penguins [HLS 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin.formaturamaxi.com.br/nhl5.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-02 05:30 AM - NBA: Orlando Magic vs Detroit Pistons [HLS 1]" group-title="NBA" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="false",[UPCOMING] 2027-01-02 05:30 AM - NBA: Orlando Magic vs Detroit Pistons [HLS 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/nba2.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-02 05:30 AM - NBA: Orlando Magic vs Detroit Pistons [HLS 2]" group-title="NBA" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="false",[UPCOMING] 2027-01-02 05:30 AM - NBA: Orlando Magic vs Detroit Pistons [HLS 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin.formaturamaxi.com.br/nba2.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-02 05:30 AM - NBA: Los Angeles Clippers vs Toronto Raptors [HLS 1]" group-title="NBA" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="false",[UPCOMING] 2027-01-02 05:30 AM - NBA: Los Angeles Clippers vs Toronto Raptors [HLS 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/nba3.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-02 05:30 AM - NBA: Los Angeles Clippers vs Toronto Raptors [HLS 2]" group-title="NBA" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="false",[UPCOMING] 2027-01-02 05:30 AM - NBA: Los Angeles Clippers vs Toronto Raptors [HLS 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin.formaturamaxi.com.br/nba3.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-02 06:00 AM - NBA: Philadelphia 76ers vs Milwaukee Bucks [HLS 1]" group-title="NBA" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="false",[UPCOMING] 2027-01-02 06:00 AM - NBA: Philadelphia 76ers vs Milwaukee Bucks [HLS 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/nba4.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-02 06:00 AM - NBA: Philadelphia 76ers vs Milwaukee Bucks [HLS 2]" group-title="NBA" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="false",[UPCOMING] 2027-01-02 06:00 AM - NBA: Philadelphia 76ers vs Milwaukee Bucks [HLS 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin.formaturamaxi.com.br/nba4.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-02 06:00 AM - NFL: Texas vs Wake Forest" group-title="NFL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png" live="false",[UPCOMING] 2027-01-02 06:00 AM - NFL: Texas vs Wake Forest
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin.formaturamaxi.com.br/ncaa3.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-02 06:00 AM - Fighting: WWE Smackdown [HLS 1]" group-title="Fighting" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png" live="false",[UPCOMING] 2027-01-02 06:00 AM - Fighting: WWE Smackdown [HLS 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://roxiestreams.info/
@@ -228,6 +358,62 @@ https://admin2.formaturamaxi.com.br/wwe.m3u8
 #EXTVLCOPT:http-referer=https://roxiestreams.info/
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 https://admin.formaturamaxi.com.br/wwe.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-02 06:30 AM - NBA: Dallas Mavericks vs Houston Rockets [HLS 1]" group-title="NBA" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="false",[UPCOMING] 2027-01-02 06:30 AM - NBA: Dallas Mavericks vs Houston Rockets [HLS 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/nba5.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-02 06:30 AM - NBA: Dallas Mavericks vs Houston Rockets [HLS 2]" group-title="NBA" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="false",[UPCOMING] 2027-01-02 06:30 AM - NBA: Dallas Mavericks vs Houston Rockets [HLS 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin.formaturamaxi.com.br/nba5.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-02 07:30 AM - NBA: Boston Celtics vs Utah Jazz [HLS 1]" group-title="NBA" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="false",[UPCOMING] 2027-01-02 07:30 AM - NBA: Boston Celtics vs Utah Jazz [HLS 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/nba6.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-02 07:30 AM - NBA: Boston Celtics vs Utah Jazz [HLS 2]" group-title="NBA" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="false",[UPCOMING] 2027-01-02 07:30 AM - NBA: Boston Celtics vs Utah Jazz [HLS 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin.formaturamaxi.com.br/nba6.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-03 02:30 AM - NFL: Washington Commanders vs Jacksonville Jaguars [HLS 1]" group-title="NFL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png" live="false",[UPCOMING] 2027-01-03 02:30 AM - NFL: Washington Commanders vs Jacksonville Jaguars [HLS 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/abbiecadabri.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-03 02:30 AM - NFL: Washington Commanders vs Jacksonville Jaguars [HLS 2]" group-title="NFL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png" live="false",[UPCOMING] 2027-01-03 02:30 AM - NFL: Washington Commanders vs Jacksonville Jaguars [HLS 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/nflalt.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-03 02:30 AM - NFL: Washington Commanders vs Jacksonville Jaguars [DASH 3]" group-title="NFL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png" live="false",[UPCOMING] 2027-01-03 02:30 AM - NFL: Washington Commanders vs Jacksonville Jaguars [DASH 3]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-03 06:00 AM - NFL: Kansas City Chiefs vs Los Angeles Chargers [HLS 1]" group-title="NFL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png" live="false",[UPCOMING] 2027-01-03 06:00 AM - NFL: Kansas City Chiefs vs Los Angeles Chargers [HLS 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/nfl2.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-03 06:00 AM - NFL: Kansas City Chiefs vs Los Angeles Chargers [HLS 2]" group-title="NFL" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png" live="false",[UPCOMING] 2027-01-03 06:00 AM - NFL: Kansas City Chiefs vs Los Angeles Chargers [HLS 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin.formaturamaxi.com.br/nfl2.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-05 06:00 AM - Fighting: WWE RAW [HLS 1]" group-title="Fighting" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png" live="false",[UPCOMING] 2027-01-05 06:00 AM - Fighting: WWE RAW [HLS 1]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
@@ -252,4 +438,58 @@ https://admin2.formaturamaxi.com.br/wwe.m3u8
 #EXTVLCOPT:http-referer=https://roxiestreams.info/
 #EXTVLCOPT:http-origin=https://roxiestreams.info
 https://admin.formaturamaxi.com.br/wwe.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-07 06:00 AM - Fighting: AEW [HLS 1]" group-title="Fighting" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png" live="false",[UPCOMING] 2027-01-07 06:00 AM - Fighting: AEW [HLS 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/aew.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-07 06:00 AM - Fighting: AEW [HLS 2]" group-title="Fighting" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png" live="false",[UPCOMING] 2027-01-07 06:00 AM - Fighting: AEW [HLS 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/aewalt.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-07 06:00 AM - Fighting: AEW [HLS 3]" group-title="Fighting" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png" live="false",[UPCOMING] 2027-01-07 06:00 AM - Fighting: AEW [HLS 3]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin.formaturamaxi.com.br/aew.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-08 06:00 AM - Fighting: TNA [HLS 1]" group-title="Fighting" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png" live="false",[UPCOMING] 2027-01-08 06:00 AM - Fighting: TNA [HLS 1]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/abc.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-08 06:00 AM - Fighting: TNA [HLS 2]" group-title="Fighting" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png" live="false",[UPCOMING] 2027-01-08 06:00 AM - Fighting: TNA [HLS 2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/cbs.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-08 06:00 AM - Fighting: TNA [HLS 3]" group-title="Fighting" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png" live="false",[UPCOMING] 2027-01-08 06:00 AM - Fighting: TNA [HLS 3]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/cnn.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-08 06:00 AM - Fighting: TNA [HLS 4]" group-title="Fighting" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png" live="false",[UPCOMING] 2027-01-08 06:00 AM - Fighting: TNA [HLS 4]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/nbc.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-08 06:00 AM - Fighting: TNA [HLS 5]" group-title="Fighting" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png" live="false",[UPCOMING] 2027-01-08 06:00 AM - Fighting: TNA [HLS 5]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/ncaa.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="[UPCOMING] 2027-01-08 06:00 AM - Fighting: TNA [HLS 6]" group-title="Fighting" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/ufc.png" live="false",[UPCOMING] 2027-01-08 06:00 AM - Fighting: TNA [HLS 6]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=https://roxiestreams.info/
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin.formaturamaxi.com.br/abc.m3u8
 
